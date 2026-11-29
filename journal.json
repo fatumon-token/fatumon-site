@@ -4,9 +4,21 @@
       "burst_1h": null,
       "burst_24h": null,
       "burst_4h": null,
-      "coin": "FIGHT",
+      "coin": "TAG",
       "first_candle": null,
       "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-11-29 13:15"
+    },
+    {
+      "burst_1h": false,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "FIGHT",
+      "first_candle": "down",
+      "h1": 4.8,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -1495,7 +1507,7 @@
     "false_per_real": 0.64,
     "known": 123,
     "real": 75,
-    "total": 124
+    "total": 125
   },
-  "updated_at": "2026-11-29T13:00:02+00:00"
+  "updated_at": "2026-11-29T14:00:02+00:00"
 }
