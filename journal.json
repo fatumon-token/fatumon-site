@@ -38,24 +38,24 @@
     },
     {
       "burst_1h": false,
-      "burst_24h": null,
+      "burst_24h": false,
       "burst_4h": false,
       "coin": "SPORTFUN",
       "first_candle": "down",
       "h1": -0.8,
-      "h24": null,
+      "h24": -0.9,
       "h4": -2.8,
       "status": "false",
       "time_utc": "2026-11-29 17:15"
     },
     {
       "burst_1h": true,
-      "burst_24h": null,
+      "burst_24h": true,
       "burst_4h": true,
       "coin": "FIGHT",
       "first_candle": "up",
       "h1": 75.8,
-      "h24": null,
+      "h24": 319.5,
       "h4": 91.0,
       "status": "real",
       "time_utc": "2026-11-29 16:30"
@@ -1581,5 +1581,5 @@
     "real": 77,
     "total": 131
   },
-  "updated_at": "2026-11-30T17:00:01+00:00"
+  "updated_at": "2026-11-30T18:00:01+00:00"
 }
