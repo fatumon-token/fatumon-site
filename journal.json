@@ -74,12 +74,12 @@
     },
     {
       "burst_1h": false,
-      "burst_24h": null,
+      "burst_24h": false,
       "burst_4h": false,
       "coin": "TAG",
       "first_candle": "down",
       "h1": -1.5,
-      "h24": null,
+      "h24": -28.4,
       "h4": -15.9,
       "status": "false",
       "time_utc": "2026-11-29 13:15"
@@ -1581,5 +1581,5 @@
     "real": 77,
     "total": 131
   },
-  "updated_at": "2026-11-30T13:00:01+00:00"
+  "updated_at": "2026-11-30T14:00:01+00:00"
 }
