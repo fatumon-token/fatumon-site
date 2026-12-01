@@ -1,10 +1,10 @@
 {
   "anomalies": 40,
-  "anomalies_24h": 67,
+  "anomalies_24h": 66,
   "coins": 474,
   "data_gb": 644,
   "exchanges": 7,
   "signals": 526,
-  "updated_at": "2026-12-01T22:00:01+00:00",
+  "updated_at": "2026-12-01T23:00:01+00:00",
   "uptime_days": 31
 }

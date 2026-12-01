@@ -3,13 +3,13 @@
     {
       "burst_1h": false,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": true,
       "coin": "HANA",
       "first_candle": "up",
       "h1": -3.4,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": -16.4,
+      "status": "real",
       "time_utc": "2026-12-01 18:00"
     },
     {
@@ -1588,10 +1588,10 @@
   "since": "2026-10-25",
   "summary": {
     "false": 54,
-    "false_per_real": 0.7,
-    "known": 131,
-    "real": 77,
+    "false_per_real": 0.69,
+    "known": 132,
+    "real": 78,
     "total": 132
   },
-  "updated_at": "2026-12-01T22:00:01+00:00"
+  "updated_at": "2026-12-01T23:00:01+00:00"
 }
