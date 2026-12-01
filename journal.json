@@ -26,12 +26,12 @@
     },
     {
       "burst_1h": true,
-      "burst_24h": null,
+      "burst_24h": true,
       "burst_4h": true,
       "coin": "FIGHT",
       "first_candle": "up",
       "h1": 27.9,
-      "h24": null,
+      "h24": 90.1,
       "h4": 34.0,
       "status": "real",
       "time_utc": "2026-11-30 00:00"
@@ -1581,5 +1581,5 @@
     "real": 77,
     "total": 131
   },
-  "updated_at": "2026-12-01T00:00:01+00:00"
+  "updated_at": "2026-12-01T01:00:01+00:00"
 }
