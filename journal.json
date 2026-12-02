@@ -1,6 +1,18 @@
 {
   "signals": [
     {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "1000RATS",
+      "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-02 16:45"
+    },
+    {
       "burst_1h": false,
       "burst_24h": null,
       "burst_4h": true,
@@ -1591,7 +1603,7 @@
     "false_per_real": 0.69,
     "known": 132,
     "real": 78,
-    "total": 132
+    "total": 133
   },
-  "updated_at": "2026-12-02T16:00:01+00:00"
+  "updated_at": "2026-12-02T17:00:01+00:00"
 }
