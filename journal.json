@@ -1,12 +1,12 @@
 {
   "signals": [
     {
-      "burst_1h": null,
+      "burst_1h": false,
       "burst_24h": null,
       "burst_4h": null,
       "coin": "TRIA",
       "first_candle": "up",
-      "h1": null,
+      "h1": 1.2,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -1617,5 +1617,5 @@
     "real": 78,
     "total": 134
   },
-  "updated_at": "2026-12-03T00:00:01+00:00"
+  "updated_at": "2026-12-03T01:00:01+00:00"
 }
