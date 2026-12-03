@@ -3,13 +3,13 @@
     {
       "burst_1h": false,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": false,
       "coin": "FHE",
       "first_candle": "down",
       "h1": 4.6,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": 3.6,
+      "status": "false",
       "time_utc": "2026-12-03 15:00"
     },
     {
@@ -1647,11 +1647,11 @@
   ],
   "since": "2026-10-25",
   "summary": {
-    "false": 57,
-    "false_per_real": 0.72,
-    "known": 136,
+    "false": 58,
+    "false_per_real": 0.73,
+    "known": 137,
     "real": 79,
     "total": 137
   },
-  "updated_at": "2026-12-03T19:00:02+00:00"
+  "updated_at": "2026-12-03T20:00:02+00:00"
 }
