@@ -1,6 +1,18 @@
 {
   "signals": [
     {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "MAGMA",
+      "first_candle": "up",
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-03 07:00"
+    },
+    {
       "burst_1h": true,
       "burst_24h": null,
       "burst_4h": true,
@@ -1627,7 +1639,7 @@
     "false_per_real": 0.71,
     "known": 135,
     "real": 79,
-    "total": 135
+    "total": 136
   },
-  "updated_at": "2026-12-03T07:00:02+00:00"
+  "updated_at": "2026-12-03T08:00:02+00:00"
 }
