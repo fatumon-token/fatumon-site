@@ -26,12 +26,12 @@
     },
     {
       "burst_1h": false,
-      "burst_24h": null,
+      "burst_24h": true,
       "burst_4h": false,
       "coin": "MAGMA",
       "first_candle": "up",
       "h1": 0.1,
-      "h24": null,
+      "h24": -15.0,
       "h4": -1.7,
       "status": "false",
       "time_utc": "2026-12-03 07:00"
@@ -1665,5 +1665,5 @@
     "real": 79,
     "total": 138
   },
-  "updated_at": "2026-12-04T07:00:02+00:00"
+  "updated_at": "2026-12-04T08:00:02+00:00"
 }
