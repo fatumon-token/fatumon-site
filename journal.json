@@ -1,6 +1,18 @@
 {
   "signals": [
     {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "EVAA",
+      "first_candle": "down",
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-04 11:00"
+    },
+    {
       "burst_1h": false,
       "burst_24h": null,
       "burst_4h": false,
@@ -1663,7 +1675,7 @@
     "false_per_real": 0.75,
     "known": 138,
     "real": 79,
-    "total": 138
+    "total": 139
   },
-  "updated_at": "2026-12-04T11:00:02+00:00"
+  "updated_at": "2026-12-04T12:00:02+00:00"
 }
