@@ -1,15 +1,27 @@
 {
   "signals": [
     {
-      "burst_1h": true,
+      "burst_1h": null,
       "burst_24h": null,
       "burst_4h": null,
+      "coin": "IDOL",
+      "first_candle": "up",
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-04 15:00"
+    },
+    {
+      "burst_1h": true,
+      "burst_24h": null,
+      "burst_4h": true,
       "coin": "EVAA",
       "first_candle": "down",
       "h1": 3.0,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": -27.9,
+      "status": "real",
       "time_utc": "2026-12-04 11:00"
     },
     {
@@ -26,12 +38,12 @@
     },
     {
       "burst_1h": false,
-      "burst_24h": null,
+      "burst_24h": true,
       "burst_4h": false,
       "coin": "FHE",
       "first_candle": "down",
       "h1": 4.6,
-      "h24": null,
+      "h24": -0.1,
       "h4": 3.6,
       "status": "false",
       "time_utc": "2026-12-03 15:00"
@@ -1672,10 +1684,10 @@
   "since": "2026-10-25",
   "summary": {
     "false": 59,
-    "false_per_real": 0.75,
-    "known": 138,
-    "real": 79,
-    "total": 139
+    "false_per_real": 0.74,
+    "known": 139,
+    "real": 80,
+    "total": 140
   },
-  "updated_at": "2026-12-04T15:00:01+00:00"
+  "updated_at": "2026-12-04T16:00:01+00:00"
 }
