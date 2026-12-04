@@ -3,13 +3,13 @@
     {
       "burst_1h": false,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": false,
       "coin": "AKE",
       "first_candle": null,
       "h1": -1.6,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": -8.3,
+      "status": "false",
       "time_utc": "2026-12-04 04:00"
     },
     {
@@ -1659,11 +1659,11 @@
   ],
   "since": "2026-10-25",
   "summary": {
-    "false": 58,
-    "false_per_real": 0.73,
-    "known": 137,
+    "false": 59,
+    "false_per_real": 0.75,
+    "known": 138,
     "real": 79,
     "total": 138
   },
-  "updated_at": "2026-12-04T08:00:02+00:00"
+  "updated_at": "2026-12-04T09:00:02+00:00"
 }
