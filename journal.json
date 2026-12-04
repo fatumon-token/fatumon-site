@@ -1,12 +1,12 @@
 {
   "signals": [
     {
-      "burst_1h": null,
+      "burst_1h": true,
       "burst_24h": null,
       "burst_4h": null,
       "coin": "IDOL",
       "first_candle": "up",
-      "h1": null,
+      "h1": -15.4,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -1689,5 +1689,5 @@
     "real": 80,
     "total": 140
   },
-  "updated_at": "2026-12-04T16:00:01+00:00"
+  "updated_at": "2026-12-04T17:00:01+00:00"
 }
