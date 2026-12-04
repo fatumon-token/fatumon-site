@@ -1,6 +1,18 @@
 {
   "signals": [
     {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "AKE",
+      "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-04 04:00"
+    },
+    {
       "burst_1h": false,
       "burst_24h": null,
       "burst_4h": false,
@@ -1651,7 +1663,7 @@
     "false_per_real": 0.73,
     "known": 137,
     "real": 79,
-    "total": 137
+    "total": 138
   },
-  "updated_at": "2026-12-04T04:00:02+00:00"
+  "updated_at": "2026-12-04T05:00:02+00:00"
 }
