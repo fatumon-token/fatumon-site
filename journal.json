@@ -38,12 +38,12 @@
     },
     {
       "burst_1h": false,
-      "burst_24h": null,
+      "burst_24h": false,
       "burst_4h": false,
       "coin": "TRIA",
       "first_candle": "up",
       "h1": 1.2,
-      "h24": null,
+      "h24": 9.8,
       "h4": 0.1,
       "status": "false",
       "time_utc": "2026-12-02 23:00"
@@ -1653,5 +1653,5 @@
     "real": 79,
     "total": 137
   },
-  "updated_at": "2026-12-03T23:00:02+00:00"
+  "updated_at": "2026-12-04T00:00:02+00:00"
 }
