@@ -1,6 +1,18 @@
 {
   "signals": [
     {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "UAI",
+      "first_candle": "up",
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-05 03:00"
+    },
+    {
       "burst_1h": true,
       "burst_24h": null,
       "burst_4h": null,
@@ -1711,7 +1723,7 @@
     "false_per_real": 0.72,
     "known": 141,
     "real": 82,
-    "total": 142
+    "total": 143
   },
-  "updated_at": "2026-12-05T03:00:01+00:00"
+  "updated_at": "2026-12-05T04:00:01+00:00"
 }
