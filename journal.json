@@ -4,9 +4,33 @@
       "burst_1h": null,
       "burst_24h": null,
       "burst_4h": null,
+      "coin": "BULLA",
+      "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-05 07:15"
+    },
+    {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "UAI",
+      "first_candle": "up",
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-05 07:00"
+    },
+    {
+      "burst_1h": false,
+      "burst_24h": null,
+      "burst_4h": null,
       "coin": "ZEREBRO",
       "first_candle": "down",
-      "h1": null,
+      "h1": 2.3,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -27,13 +51,13 @@
     {
       "burst_1h": true,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": true,
       "coin": "UAI",
       "first_candle": "up",
       "h1": 9.5,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": 27.0,
+      "status": "real",
       "time_utc": "2026-12-05 03:00"
     },
     {
@@ -1744,10 +1768,10 @@
   "since": "2026-10-25",
   "summary": {
     "false": 59,
-    "false_per_real": 0.71,
-    "known": 142,
-    "real": 83,
-    "total": 145
+    "false_per_real": 0.7,
+    "known": 143,
+    "real": 84,
+    "total": 147
   },
-  "updated_at": "2026-12-05T07:00:01+00:00"
+  "updated_at": "2026-12-05T08:00:01+00:00"
 }
