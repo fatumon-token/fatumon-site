@@ -4,9 +4,21 @@
       "burst_1h": null,
       "burst_24h": null,
       "burst_4h": null,
-      "coin": "ESPORTS",
+      "coin": "BULLA",
       "first_candle": null,
       "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-05 11:45"
+    },
+    {
+      "burst_1h": false,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "ESPORTS",
+      "first_candle": "down",
+      "h1": -5.4,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -27,25 +39,25 @@
     {
       "burst_1h": true,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": true,
       "coin": "BULLA",
       "first_candle": "down",
       "h1": -15.1,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": -17.8,
+      "status": "real",
       "time_utc": "2026-12-05 07:15"
     },
     {
       "burst_1h": true,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": true,
       "coin": "UAI",
       "first_candle": "up",
       "h1": 7.3,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": 6.9,
+      "status": "real",
       "time_utc": "2026-12-05 07:00"
     },
     {
@@ -122,12 +134,12 @@
     },
     {
       "burst_1h": true,
-      "burst_24h": null,
+      "burst_24h": true,
       "burst_4h": true,
       "coin": "EVAA",
       "first_candle": "down",
       "h1": 3.0,
-      "h24": null,
+      "h24": -78.7,
       "h4": -27.9,
       "status": "real",
       "time_utc": "2026-12-04 11:00"
@@ -1792,10 +1804,10 @@
   "since": "2026-10-25",
   "summary": {
     "false": 60,
-    "false_per_real": 0.71,
-    "known": 145,
-    "real": 85,
-    "total": 149
+    "false_per_real": 0.69,
+    "known": 147,
+    "real": 87,
+    "total": 150
   },
-  "updated_at": "2026-12-05T11:00:01+00:00"
+  "updated_at": "2026-12-05T12:00:01+00:00"
 }
