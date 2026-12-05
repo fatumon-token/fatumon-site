@@ -1,12 +1,12 @@
 {
   "signals": [
     {
-      "burst_1h": null,
+      "burst_1h": true,
       "burst_24h": null,
       "burst_4h": null,
       "coin": "EVAA",
-      "first_candle": null,
-      "h1": null,
+      "first_candle": "up",
+      "h1": 37.1,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -1713,5 +1713,5 @@
     "real": 82,
     "total": 142
   },
-  "updated_at": "2026-12-05T01:00:01+00:00"
+  "updated_at": "2026-12-05T02:00:01+00:00"
 }
