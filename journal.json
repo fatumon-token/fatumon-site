@@ -1,12 +1,12 @@
 {
   "signals": [
     {
-      "burst_1h": null,
+      "burst_1h": true,
       "burst_24h": null,
       "burst_4h": null,
       "coin": "UAI",
       "first_candle": "down",
-      "h1": null,
+      "h1": -2.7,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -27,13 +27,13 @@
     {
       "burst_1h": false,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": false,
       "coin": "ESPORTS",
       "first_candle": "down",
       "h1": -5.4,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": -13.4,
+      "status": "false",
       "time_utc": "2026-12-05 10:15"
     },
     {
@@ -1815,11 +1815,11 @@
   ],
   "since": "2026-10-25",
   "summary": {
-    "false": 60,
-    "false_per_real": 0.68,
-    "known": 148,
+    "false": 61,
+    "false_per_real": 0.69,
+    "known": 149,
     "real": 88,
     "total": 151
   },
-  "updated_at": "2026-12-05T14:00:01+00:00"
+  "updated_at": "2026-12-05T15:00:01+00:00"
 }
