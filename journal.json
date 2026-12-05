@@ -134,12 +134,12 @@
     },
     {
       "burst_1h": true,
-      "burst_24h": null,
+      "burst_24h": true,
       "burst_4h": true,
       "coin": "IDOL",
       "first_candle": "up",
       "h1": -15.4,
-      "h24": null,
+      "h24": -12.8,
       "h4": -14.9,
       "status": "real",
       "time_utc": "2026-12-04 15:00"
@@ -1821,5 +1821,5 @@
     "real": 88,
     "total": 151
   },
-  "updated_at": "2026-12-05T15:00:01+00:00"
+  "updated_at": "2026-12-05T16:00:01+00:00"
 }
