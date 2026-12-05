@@ -4,8 +4,20 @@
       "burst_1h": null,
       "burst_24h": null,
       "burst_4h": null,
-      "coin": "BULLA",
+      "coin": "UAI",
       "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-05 12:45"
+    },
+    {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "BULLA",
+      "first_candle": "down",
       "h1": null,
       "h24": null,
       "h4": null,
@@ -1807,7 +1819,7 @@
     "false_per_real": 0.69,
     "known": 147,
     "real": 87,
-    "total": 150
+    "total": 151
   },
-  "updated_at": "2026-12-05T12:00:01+00:00"
+  "updated_at": "2026-12-05T13:00:01+00:00"
 }
