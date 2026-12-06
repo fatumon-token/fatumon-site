@@ -4,9 +4,21 @@
       "burst_1h": null,
       "burst_24h": null,
       "burst_4h": null,
+      "coin": "AVAAI",
+      "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-06 22:15"
+    },
+    {
+      "burst_1h": false,
+      "burst_24h": null,
+      "burst_4h": null,
       "coin": "ESPORTS",
       "first_candle": "down",
-      "h1": null,
+      "h1": -3.2,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -1963,7 +1975,7 @@
     "false_per_real": 0.67,
     "known": 162,
     "real": 97,
-    "total": 163
+    "total": 164
   },
-  "updated_at": "2026-12-06T22:00:02+00:00"
+  "updated_at": "2026-12-06T23:00:02+00:00"
 }
