@@ -27,13 +27,13 @@
     {
       "burst_1h": true,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": true,
       "coin": "POWER",
       "first_candle": "down",
       "h1": 0.0,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": -1.4,
+      "status": "real",
       "time_utc": "2026-12-06 01:45"
     },
     {
@@ -134,12 +134,12 @@
     },
     {
       "burst_1h": false,
-      "burst_24h": null,
+      "burst_24h": false,
       "burst_4h": false,
       "coin": "ZEREBRO",
       "first_candle": "down",
       "h1": 2.3,
-      "h24": null,
+      "h24": -0.0,
       "h4": 6.5,
       "status": "false",
       "time_utc": "2026-12-05 05:45"
@@ -1876,10 +1876,10 @@
   "since": "2026-10-25",
   "summary": {
     "false": 62,
-    "false_per_real": 0.68,
-    "known": 153,
-    "real": 91,
+    "false_per_real": 0.67,
+    "known": 154,
+    "real": 92,
     "total": 156
   },
-  "updated_at": "2026-12-06T06:00:01+00:00"
+  "updated_at": "2026-12-06T07:00:02+00:00"
 }
