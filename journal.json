@@ -4,9 +4,21 @@
       "burst_1h": null,
       "burst_24h": null,
       "burst_4h": null,
-      "coin": "POWER",
-      "first_candle": null,
+      "coin": "TAG",
+      "first_candle": "up",
       "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-06 15:00"
+    },
+    {
+      "burst_1h": false,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "POWER",
+      "first_candle": "up",
+      "h1": 13.3,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -15,25 +27,25 @@
     {
       "burst_1h": true,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": true,
       "coin": "ESPORTS",
       "first_candle": "up",
       "h1": 8.5,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": 19.8,
+      "status": "real",
       "time_utc": "2026-12-06 11:00"
     },
     {
       "burst_1h": false,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": false,
       "coin": "MAVIA",
       "first_candle": "up",
       "h1": 2.9,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": 3.6,
+      "status": "false",
       "time_utc": "2026-12-06 11:00"
     },
     {
@@ -1935,11 +1947,11 @@
   ],
   "since": "2026-10-25",
   "summary": {
-    "false": 64,
+    "false": 65,
     "false_per_real": 0.68,
-    "known": 158,
-    "real": 94,
-    "total": 161
+    "known": 160,
+    "real": 95,
+    "total": 162
   },
-  "updated_at": "2026-12-06T15:00:02+00:00"
+  "updated_at": "2026-12-06T16:00:02+00:00"
 }
