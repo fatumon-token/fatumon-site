@@ -1,15 +1,39 @@
 {
   "signals": [
     {
-      "burst_1h": false,
+      "burst_1h": null,
       "burst_24h": null,
       "burst_4h": null,
+      "coin": "AVAAI",
+      "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-06 08:45"
+    },
+    {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "POWER",
+      "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-06 08:15"
+    },
+    {
+      "burst_1h": false,
+      "burst_24h": null,
+      "burst_4h": true,
       "coin": "AVAAI",
       "first_candle": "up",
       "h1": 1.9,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": 14.1,
+      "status": "real",
       "time_utc": "2026-12-06 04:00"
     },
     {
@@ -1876,10 +1900,10 @@
   "since": "2026-10-25",
   "summary": {
     "false": 62,
-    "false_per_real": 0.67,
-    "known": 155,
-    "real": 93,
-    "total": 156
+    "false_per_real": 0.66,
+    "known": 156,
+    "real": 94,
+    "total": 158
   },
-  "updated_at": "2026-12-06T08:00:01+00:00"
+  "updated_at": "2026-12-06T09:00:02+00:00"
 }
