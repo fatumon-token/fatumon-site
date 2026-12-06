@@ -4,9 +4,21 @@
       "burst_1h": null,
       "burst_24h": null,
       "burst_4h": null,
-      "coin": "EVAA",
+      "coin": "AVAAI",
       "first_candle": "up",
       "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-06 04:00"
+    },
+    {
+      "burst_1h": true,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "EVAA",
+      "first_candle": "up",
+      "h1": -1.1,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -1867,7 +1879,7 @@
     "false_per_real": 0.68,
     "known": 153,
     "real": 91,
-    "total": 155
+    "total": 156
   },
-  "updated_at": "2026-12-06T04:00:01+00:00"
+  "updated_at": "2026-12-06T05:00:02+00:00"
 }
