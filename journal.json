@@ -1,12 +1,12 @@
 {
   "signals": [
     {
-      "burst_1h": null,
+      "burst_1h": false,
       "burst_24h": null,
       "burst_4h": null,
       "coin": "AVAAI",
       "first_candle": "up",
-      "h1": null,
+      "h1": 1.9,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -146,12 +146,12 @@
     },
     {
       "burst_1h": true,
-      "burst_24h": null,
+      "burst_24h": true,
       "burst_4h": true,
       "coin": "EVAA",
       "first_candle": "up",
       "h1": 6.6,
-      "h24": null,
+      "h24": -28.2,
       "h4": 12.3,
       "status": "real",
       "time_utc": "2026-12-05 04:45"
@@ -1881,5 +1881,5 @@
     "real": 91,
     "total": 156
   },
-  "updated_at": "2026-12-06T05:00:02+00:00"
+  "updated_at": "2026-12-06T06:00:01+00:00"
 }
