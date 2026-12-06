@@ -134,12 +134,12 @@
     },
     {
       "burst_1h": true,
-      "burst_24h": null,
+      "burst_24h": true,
       "burst_4h": true,
       "coin": "EVAA",
       "first_candle": "up",
       "h1": 37.1,
-      "h24": null,
+      "h24": -19.9,
       "h4": 64.2,
       "status": "real",
       "time_utc": "2026-12-05 00:15"
@@ -1845,5 +1845,5 @@
     "real": 91,
     "total": 153
   },
-  "updated_at": "2026-12-06T00:00:02+00:00"
+  "updated_at": "2026-12-06T01:00:01+00:00"
 }
