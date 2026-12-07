@@ -1,12 +1,12 @@
 {
   "signals": [
     {
-      "burst_1h": null,
+      "burst_1h": false,
       "burst_24h": null,
       "burst_4h": null,
       "coin": "SKYAI",
-      "first_candle": null,
-      "h1": null,
+      "first_candle": "down",
+      "h1": 1.7,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -50,12 +50,12 @@
     },
     {
       "burst_1h": true,
-      "burst_24h": null,
+      "burst_24h": true,
       "burst_4h": true,
       "coin": "TAG",
       "first_candle": "up",
       "h1": 4.7,
-      "h24": null,
+      "h24": -0.8,
       "h4": 4.2,
       "status": "real",
       "time_utc": "2026-12-06 15:00"
@@ -2001,5 +2001,5 @@
     "real": 100,
     "total": 166
   },
-  "updated_at": "2026-12-07T15:00:02+00:00"
+  "updated_at": "2026-12-07T16:00:02+00:00"
 }
