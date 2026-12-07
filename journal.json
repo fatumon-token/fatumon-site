@@ -1,12 +1,12 @@
 {
   "signals": [
     {
-      "burst_1h": null,
+      "burst_1h": true,
       "burst_24h": null,
       "burst_4h": null,
       "coin": "AVAAI",
-      "first_candle": null,
-      "h1": null,
+      "first_candle": "up",
+      "h1": 1.1,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -1977,5 +1977,5 @@
     "real": 97,
     "total": 164
   },
-  "updated_at": "2026-12-06T23:00:02+00:00"
+  "updated_at": "2026-12-07T00:00:02+00:00"
 }
