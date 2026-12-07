@@ -1,6 +1,18 @@
 {
   "signals": [
     {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "CHILLGUY",
+      "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-07 22:45"
+    },
+    {
       "burst_1h": true,
       "burst_24h": null,
       "burst_4h": null,
@@ -50,12 +62,12 @@
     },
     {
       "burst_1h": true,
-      "burst_24h": null,
+      "burst_24h": true,
       "burst_4h": true,
       "coin": "AVAAI",
       "first_candle": "up",
       "h1": 1.1,
-      "h24": null,
+      "h24": -52.8,
       "h4": -54.2,
       "status": "real",
       "time_utc": "2026-12-06 22:15"
@@ -2023,7 +2035,7 @@
     "false_per_real": 0.67,
     "known": 167,
     "real": 100,
-    "total": 168
+    "total": 169
   },
-  "updated_at": "2026-12-07T22:00:02+00:00"
+  "updated_at": "2026-12-07T23:00:02+00:00"
 }
