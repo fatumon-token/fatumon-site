@@ -62,24 +62,24 @@
     },
     {
       "burst_1h": true,
-      "burst_24h": null,
+      "burst_24h": true,
       "burst_4h": true,
       "coin": "ESPORTS",
       "first_candle": "up",
       "h1": 8.5,
-      "h24": null,
+      "h24": -3.5,
       "h4": 19.8,
       "status": "real",
       "time_utc": "2026-12-06 11:00"
     },
     {
       "burst_1h": false,
-      "burst_24h": null,
+      "burst_24h": false,
       "burst_4h": false,
       "coin": "MAVIA",
       "first_candle": "up",
       "h1": 2.9,
-      "h24": null,
+      "h24": 7.1,
       "h4": 3.6,
       "status": "false",
       "time_utc": "2026-12-06 11:00"
@@ -1989,5 +1989,5 @@
     "real": 100,
     "total": 165
   },
-  "updated_at": "2026-12-07T11:00:02+00:00"
+  "updated_at": "2026-12-07T12:00:02+00:00"
 }
