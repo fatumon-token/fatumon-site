@@ -1,12 +1,12 @@
 {
   "signals": [
     {
-      "burst_1h": null,
+      "burst_1h": false,
       "burst_24h": null,
       "burst_4h": null,
       "coin": "HEI",
       "first_candle": "down",
-      "h1": null,
+      "h1": -8.1,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -86,12 +86,12 @@
     },
     {
       "burst_1h": true,
-      "burst_24h": null,
+      "burst_24h": true,
       "burst_4h": true,
       "coin": "BLESS",
       "first_candle": "up",
       "h1": -14.6,
-      "h24": null,
+      "h24": -18.1,
       "h4": -14.4,
       "status": "real",
       "time_utc": "2026-12-07 18:30"
@@ -2109,5 +2109,5 @@
     "real": 103,
     "total": 175
   },
-  "updated_at": "2026-12-08T19:00:01+00:00"
+  "updated_at": "2026-12-08T20:00:01+00:00"
 }
