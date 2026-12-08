@@ -4,9 +4,21 @@
       "burst_1h": null,
       "burst_24h": null,
       "burst_4h": null,
+      "coin": "GUA",
+      "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-08 12:45"
+    },
+    {
+      "burst_1h": false,
+      "burst_24h": null,
+      "burst_4h": null,
       "coin": "LYN",
       "first_candle": "down",
-      "h1": null,
+      "h1": -6.7,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -2047,7 +2059,7 @@
     "false_per_real": 0.67,
     "known": 169,
     "real": 101,
-    "total": 170
+    "total": 171
   },
-  "updated_at": "2026-12-08T12:00:01+00:00"
+  "updated_at": "2026-12-08T13:00:01+00:00"
 }
