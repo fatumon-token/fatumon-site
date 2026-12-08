@@ -1,6 +1,18 @@
 {
   "signals": [
     {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "LYN",
+      "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-08 10:45"
+    },
+    {
       "burst_1h": false,
       "burst_24h": null,
       "burst_4h": false,
@@ -2035,7 +2047,7 @@
     "false_per_real": 0.67,
     "known": 169,
     "real": 101,
-    "total": 169
+    "total": 170
   },
-  "updated_at": "2026-12-08T10:00:01+00:00"
+  "updated_at": "2026-12-08T11:00:01+00:00"
 }
