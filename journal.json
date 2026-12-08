@@ -1,24 +1,24 @@
 {
   "signals": [
     {
-      "burst_1h": null,
+      "burst_1h": false,
       "burst_24h": null,
       "burst_4h": null,
       "coin": "SPORTFUN",
-      "first_candle": null,
-      "h1": null,
+      "first_candle": "down",
+      "h1": -2.3,
       "h24": null,
       "h4": null,
       "status": "pending",
       "time_utc": "2026-12-08 14:15"
     },
     {
-      "burst_1h": null,
+      "burst_1h": false,
       "burst_24h": null,
       "burst_4h": null,
       "coin": "BAN",
       "first_candle": "up",
-      "h1": null,
+      "h1": 1.0,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -39,13 +39,13 @@
     {
       "burst_1h": false,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": false,
       "coin": "LYN",
       "first_candle": "down",
       "h1": -6.7,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": -5.5,
+      "status": "false",
       "time_utc": "2026-12-08 10:45"
     },
     {
@@ -2079,11 +2079,11 @@
   ],
   "since": "2026-10-25",
   "summary": {
-    "false": 68,
-    "false_per_real": 0.67,
-    "known": 169,
+    "false": 69,
+    "false_per_real": 0.68,
+    "known": 170,
     "real": 101,
     "total": 173
   },
-  "updated_at": "2026-12-08T15:00:01+00:00"
+  "updated_at": "2026-12-08T16:00:01+00:00"
 }
