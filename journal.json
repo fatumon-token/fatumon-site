@@ -4,9 +4,33 @@
       "burst_1h": null,
       "burst_24h": null,
       "burst_4h": null,
-      "coin": "GUA",
+      "coin": "SPORTFUN",
+      "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-08 14:15"
+    },
+    {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "BAN",
       "first_candle": "up",
       "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-08 14:00"
+    },
+    {
+      "burst_1h": true,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "GUA",
+      "first_candle": "up",
+      "h1": -0.1,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -62,12 +86,12 @@
     },
     {
       "burst_1h": false,
-      "burst_24h": null,
+      "burst_24h": true,
       "burst_4h": false,
       "coin": "SKYAI",
       "first_candle": "down",
       "h1": 1.7,
-      "h24": null,
+      "h24": 3.2,
       "h4": 0.3,
       "status": "false",
       "time_utc": "2026-12-07 14:15"
@@ -2059,7 +2083,7 @@
     "false_per_real": 0.67,
     "known": 169,
     "real": 101,
-    "total": 171
+    "total": 173
   },
-  "updated_at": "2026-12-08T14:00:01+00:00"
+  "updated_at": "2026-12-08T15:00:01+00:00"
 }
