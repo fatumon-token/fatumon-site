@@ -15,13 +15,13 @@
     {
       "burst_1h": false,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": false,
       "coin": "TRUST",
       "first_candle": "up",
       "h1": 2.1,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": 7.2,
+      "status": "false",
       "time_utc": "2026-12-08 16:00"
     },
     {
@@ -2103,11 +2103,11 @@
   ],
   "since": "2026-10-25",
   "summary": {
-    "false": 70,
-    "false_per_real": 0.68,
-    "known": 173,
+    "false": 71,
+    "false_per_real": 0.69,
+    "known": 174,
     "real": 103,
     "total": 175
   },
-  "updated_at": "2026-12-08T20:00:01+00:00"
+  "updated_at": "2026-12-08T21:00:01+00:00"
 }
