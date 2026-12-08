@@ -3,13 +3,13 @@
     {
       "burst_1h": false,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": false,
       "coin": "HEI",
       "first_candle": "down",
       "h1": -8.1,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": -11.7,
+      "status": "false",
       "time_utc": "2026-12-08 18:00"
     },
     {
@@ -2103,11 +2103,11 @@
   ],
   "since": "2026-10-25",
   "summary": {
-    "false": 71,
-    "false_per_real": 0.69,
-    "known": 174,
+    "false": 72,
+    "false_per_real": 0.7,
+    "known": 175,
     "real": 103,
     "total": 175
   },
-  "updated_at": "2026-12-08T22:00:01+00:00"
+  "updated_at": "2026-12-08T23:00:01+00:00"
 }
