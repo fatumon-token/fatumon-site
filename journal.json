@@ -1,6 +1,18 @@
 {
   "signals": [
     {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "TRUST",
+      "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-09 09:30"
+    },
+    {
       "burst_1h": true,
       "burst_24h": null,
       "burst_4h": null,
@@ -15,13 +27,13 @@
     {
       "burst_1h": false,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": false,
       "coin": "LYN",
       "first_candle": "down",
       "h1": 2.6,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": 7.6,
+      "status": "false",
       "time_utc": "2026-12-09 05:00"
     },
     {
@@ -2139,11 +2151,11 @@
   ],
   "since": "2026-10-25",
   "summary": {
-    "false": 72,
-    "false_per_real": 0.69,
-    "known": 176,
+    "false": 73,
+    "false_per_real": 0.7,
+    "known": 177,
     "real": 104,
-    "total": 178
+    "total": 179
   },
-  "updated_at": "2026-12-09T09:00:01+00:00"
+  "updated_at": "2026-12-09T10:00:01+00:00"
 }
