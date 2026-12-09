@@ -5,7 +5,7 @@
       "burst_24h": null,
       "burst_4h": null,
       "coin": "TRUST",
-      "first_candle": null,
+      "first_candle": "down",
       "h1": null,
       "h24": null,
       "h4": null,
@@ -2157,5 +2157,5 @@
     "real": 104,
     "total": 179
   },
-  "updated_at": "2026-12-09T10:00:01+00:00"
+  "updated_at": "2026-12-09T11:00:01+00:00"
 }
