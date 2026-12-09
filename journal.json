@@ -74,12 +74,12 @@
     },
     {
       "burst_1h": false,
-      "burst_24h": null,
+      "burst_24h": false,
       "burst_4h": false,
       "coin": "CHILLGUY",
       "first_candle": "up",
       "h1": 0.6,
-      "h24": null,
+      "h24": -1.1,
       "h4": 3.7,
       "status": "false",
       "time_utc": "2026-12-07 22:45"
@@ -2109,5 +2109,5 @@
     "real": 103,
     "total": 175
   },
-  "updated_at": "2026-12-08T23:00:01+00:00"
+  "updated_at": "2026-12-09T00:00:01+00:00"
 }
