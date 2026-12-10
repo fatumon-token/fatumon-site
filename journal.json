@@ -3,13 +3,13 @@
     {
       "burst_1h": true,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": true,
       "coin": "POWER",
       "first_candle": "down",
       "h1": 3.1,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": 90.6,
+      "status": "real",
       "time_utc": "2026-12-10 13:30"
     },
     {
@@ -2176,10 +2176,10 @@
   "since": "2026-10-25",
   "summary": {
     "false": 74,
-    "false_per_real": 0.7,
-    "known": 180,
-    "real": 106,
+    "false_per_real": 0.69,
+    "known": 181,
+    "real": 107,
     "total": 181
   },
-  "updated_at": "2026-12-10T18:00:01+00:00"
+  "updated_at": "2026-12-10T19:00:01+00:00"
 }
