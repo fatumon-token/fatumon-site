@@ -1,6 +1,30 @@
 {
   "signals": [
     {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "POWER",
+      "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-10 13:30"
+    },
+    {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "1000RATS",
+      "first_candle": "down",
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-10 13:00"
+    },
+    {
       "burst_1h": true,
       "burst_24h": null,
       "burst_4h": true,
@@ -2155,7 +2179,7 @@
     "false_per_real": 0.69,
     "known": 179,
     "real": 106,
-    "total": 179
+    "total": 181
   },
-  "updated_at": "2026-12-10T13:00:02+00:00"
+  "updated_at": "2026-12-10T14:00:02+00:00"
 }
