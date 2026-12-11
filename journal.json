@@ -4,9 +4,21 @@
       "burst_1h": null,
       "burst_24h": null,
       "burst_4h": null,
+      "coin": "PREDICT",
+      "first_candle": "down",
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-11 11:00"
+    },
+    {
+      "burst_1h": true,
+      "burst_24h": null,
+      "burst_4h": null,
       "coin": "PHAROS",
       "first_candle": "up",
-      "h1": null,
+      "h1": 23.8,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -2215,7 +2227,7 @@
     "false_per_real": 0.69,
     "known": 182,
     "real": 108,
-    "total": 184
+    "total": 185
   },
-  "updated_at": "2026-12-11T11:00:02+00:00"
+  "updated_at": "2026-12-11T12:00:02+00:00"
 }
