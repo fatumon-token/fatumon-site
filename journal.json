@@ -3,13 +3,13 @@
     {
       "burst_1h": false,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": true,
       "coin": "RIVER",
       "first_candle": "up",
       "h1": 2.7,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": 15.9,
+      "status": "real",
       "time_utc": "2026-12-12 07:30"
     },
     {
@@ -2285,9 +2285,9 @@
   "summary": {
     "false": 76,
     "false_per_real": 0.67,
-    "known": 189,
-    "real": 113,
+    "known": 190,
+    "real": 114,
     "total": 190
   },
-  "updated_at": "2026-12-12T12:00:02+00:00"
+  "updated_at": "2026-12-12T13:00:02+00:00"
 }
