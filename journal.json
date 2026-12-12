@@ -1,6 +1,18 @@
 {
   "signals": [
     {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "CHILLGUY",
+      "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-12 17:30"
+    },
+    {
       "burst_1h": false,
       "burst_24h": null,
       "burst_4h": true,
@@ -2287,7 +2299,7 @@
     "false_per_real": 0.67,
     "known": 190,
     "real": 114,
-    "total": 190
+    "total": 191
   },
-  "updated_at": "2026-12-12T17:00:02+00:00"
+  "updated_at": "2026-12-12T18:00:02+00:00"
 }
