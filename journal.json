@@ -1,12 +1,12 @@
 {
   "signals": [
     {
-      "burst_1h": null,
+      "burst_1h": false,
       "burst_24h": null,
       "burst_4h": null,
       "coin": "RIVER",
       "first_candle": "up",
-      "h1": null,
+      "h1": 2.7,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -86,12 +86,12 @@
     },
     {
       "burst_1h": false,
-      "burst_24h": null,
+      "burst_24h": false,
       "burst_4h": false,
       "coin": "BLUAI",
       "first_candle": "down",
       "h1": -1.9,
-      "h24": null,
+      "h24": -4.3,
       "h4": -2.4,
       "status": "false",
       "time_utc": "2026-12-11 09:00"
@@ -2289,5 +2289,5 @@
     "real": 112,
     "total": 190
   },
-  "updated_at": "2026-12-12T09:00:02+00:00"
+  "updated_at": "2026-12-12T10:00:02+00:00"
 }
