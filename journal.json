@@ -4,8 +4,20 @@
       "burst_1h": null,
       "burst_24h": null,
       "burst_4h": null,
-      "coin": "HEI",
+      "coin": "RIVER",
       "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-12 07:30"
+    },
+    {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "HEI",
+      "first_candle": "down",
       "h1": null,
       "h24": null,
       "h4": null,
@@ -2275,7 +2287,7 @@
     "false_per_real": 0.68,
     "known": 187,
     "real": 111,
-    "total": 189
+    "total": 190
   },
-  "updated_at": "2026-12-12T07:00:02+00:00"
+  "updated_at": "2026-12-12T08:00:02+00:00"
 }
