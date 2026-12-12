@@ -1,6 +1,18 @@
 {
   "signals": [
     {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "HEI",
+      "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-12 06:30"
+    },
+    {
       "burst_1h": true,
       "burst_24h": null,
       "burst_4h": null,
@@ -15,13 +27,13 @@
     {
       "burst_1h": true,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": true,
       "coin": "CLO",
       "first_candle": "down",
       "h1": 3.2,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": 2.2,
+      "status": "real",
       "time_utc": "2026-12-12 02:00"
     },
     {
@@ -2260,10 +2272,10 @@
   "since": "2026-10-25",
   "summary": {
     "false": 76,
-    "false_per_real": 0.69,
-    "known": 186,
-    "real": 110,
-    "total": 188
+    "false_per_real": 0.68,
+    "known": 187,
+    "real": 111,
+    "total": 189
   },
-  "updated_at": "2026-12-12T06:00:02+00:00"
+  "updated_at": "2026-12-12T07:00:02+00:00"
 }
