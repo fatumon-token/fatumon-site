@@ -15,13 +15,13 @@
     {
       "burst_1h": true,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": true,
       "coin": "HEI",
       "first_candle": "down",
       "h1": 1.4,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": -1.4,
+      "status": "real",
       "time_utc": "2026-12-12 06:30"
     },
     {
@@ -62,12 +62,12 @@
     },
     {
       "burst_1h": true,
-      "burst_24h": null,
+      "burst_24h": true,
       "burst_4h": true,
       "coin": "PREDICT",
       "first_candle": "down",
       "h1": 6.4,
-      "h24": null,
+      "h24": -3.3,
       "h4": -12.2,
       "status": "real",
       "time_utc": "2026-12-11 11:00"
@@ -2284,10 +2284,10 @@
   "since": "2026-10-25",
   "summary": {
     "false": 76,
-    "false_per_real": 0.68,
-    "known": 188,
-    "real": 112,
+    "false_per_real": 0.67,
+    "known": 189,
+    "real": 113,
     "total": 190
   },
-  "updated_at": "2026-12-12T11:00:02+00:00"
+  "updated_at": "2026-12-12T12:00:02+00:00"
 }
