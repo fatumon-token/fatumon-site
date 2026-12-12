@@ -74,12 +74,12 @@
     },
     {
       "burst_1h": true,
-      "burst_24h": null,
+      "burst_24h": true,
       "burst_4h": true,
       "coin": "PHAROS",
       "first_candle": "up",
       "h1": 23.8,
-      "h24": null,
+      "h24": -2.9,
       "h4": 16.6,
       "status": "real",
       "time_utc": "2026-12-11 10:00"
@@ -2289,5 +2289,5 @@
     "real": 112,
     "total": 190
   },
-  "updated_at": "2026-12-12T10:00:02+00:00"
+  "updated_at": "2026-12-12T11:00:02+00:00"
 }
