@@ -26,12 +26,12 @@
     },
     {
       "burst_1h": true,
-      "burst_24h": null,
+      "burst_24h": true,
       "burst_4h": true,
       "coin": "HEI",
       "first_candle": "down",
       "h1": 1.4,
-      "h24": null,
+      "h24": -5.5,
       "h4": -1.4,
       "status": "real",
       "time_utc": "2026-12-12 06:30"
@@ -2301,5 +2301,5 @@
     "real": 114,
     "total": 191
   },
-  "updated_at": "2026-12-13T07:00:01+00:00"
+  "updated_at": "2026-12-13T08:00:01+00:00"
 }
