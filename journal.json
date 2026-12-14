@@ -1,6 +1,30 @@
 {
   "signals": [
     {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "WET",
+      "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-14 06:30"
+    },
+    {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "KOMA",
+      "first_candle": "down",
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-14 06:00"
+    },
+    {
       "burst_1h": false,
       "burst_24h": null,
       "burst_4h": null,
@@ -2323,7 +2347,7 @@
     "false_per_real": 0.68,
     "known": 192,
     "real": 114,
-    "total": 193
+    "total": 195
   },
-  "updated_at": "2026-12-14T06:00:01+00:00"
+  "updated_at": "2026-12-14T07:00:01+00:00"
 }
