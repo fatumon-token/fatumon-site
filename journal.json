@@ -4,8 +4,32 @@
       "burst_1h": null,
       "burst_24h": null,
       "burst_4h": null,
-      "coin": "WET",
+      "coin": "MOVR",
       "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-14 07:30"
+    },
+    {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "TRUTH",
+      "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-14 07:30"
+    },
+    {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "WET",
+      "first_candle": "up",
       "h1": null,
       "h24": null,
       "h4": null,
@@ -13,12 +37,12 @@
       "time_utc": "2026-12-14 06:30"
     },
     {
-      "burst_1h": null,
+      "burst_1h": true,
       "burst_24h": null,
       "burst_4h": null,
       "coin": "KOMA",
       "first_candle": "down",
-      "h1": null,
+      "h1": -10.6,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -2347,7 +2371,7 @@
     "false_per_real": 0.68,
     "known": 192,
     "real": 114,
-    "total": 195
+    "total": 197
   },
-  "updated_at": "2026-12-14T07:00:01+00:00"
+  "updated_at": "2026-12-14T08:00:01+00:00"
 }
