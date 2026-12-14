@@ -39,13 +39,13 @@
     {
       "burst_1h": true,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": true,
       "coin": "KOMA",
       "first_candle": "down",
       "h1": -10.6,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": -13.0,
+      "status": "real",
       "time_utc": "2026-12-14 06:00"
     },
     {
@@ -2369,9 +2369,9 @@
   "summary": {
     "false": 79,
     "false_per_real": 0.69,
-    "known": 193,
-    "real": 114,
+    "known": 194,
+    "real": 115,
     "total": 197
   },
-  "updated_at": "2026-12-14T10:00:01+00:00"
+  "updated_at": "2026-12-14T11:00:01+00:00"
 }
