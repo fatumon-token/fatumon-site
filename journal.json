@@ -1,12 +1,12 @@
 {
   "signals": [
     {
-      "burst_1h": null,
+      "burst_1h": false,
       "burst_24h": null,
       "burst_4h": null,
       "coin": "MOVR",
       "first_candle": "up",
-      "h1": null,
+      "h1": 2.2,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -2325,5 +2325,5 @@
     "real": 114,
     "total": 193
   },
-  "updated_at": "2026-12-14T05:00:01+00:00"
+  "updated_at": "2026-12-14T06:00:01+00:00"
 }
