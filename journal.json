@@ -3,13 +3,13 @@
     {
       "burst_1h": true,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": true,
       "coin": "TRUTH",
       "first_candle": "up",
       "h1": 4.7,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": -7.7,
+      "status": "real",
       "time_utc": "2026-12-14 13:00"
     },
     {
@@ -2381,9 +2381,9 @@
   "summary": {
     "false": 80,
     "false_per_real": 0.68,
-    "known": 197,
-    "real": 117,
+    "known": 198,
+    "real": 118,
     "total": 198
   },
-  "updated_at": "2026-12-14T17:00:01+00:00"
+  "updated_at": "2026-12-14T18:00:01+00:00"
 }
