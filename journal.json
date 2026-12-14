@@ -1,6 +1,18 @@
 {
   "signals": [
     {
+      "burst_1h": null,
+      "burst_24h": null,
+      "burst_4h": null,
+      "coin": "CLANKER",
+      "first_candle": null,
+      "h1": null,
+      "h24": null,
+      "h4": null,
+      "status": "pending",
+      "time_utc": "2026-12-13 23:30"
+    },
+    {
       "burst_1h": false,
       "burst_24h": false,
       "burst_4h": false,
@@ -2299,7 +2311,7 @@
     "false_per_real": 0.68,
     "known": 191,
     "real": 114,
-    "total": 191
+    "total": 192
   },
-  "updated_at": "2026-12-13T23:00:01+00:00"
+  "updated_at": "2026-12-14T00:00:01+00:00"
 }
