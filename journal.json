@@ -5,7 +5,7 @@
       "burst_24h": null,
       "burst_4h": null,
       "coin": "MOVR",
-      "first_candle": null,
+      "first_candle": "up",
       "h1": null,
       "h24": null,
       "h4": null,
@@ -15,13 +15,13 @@
     {
       "burst_1h": false,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": false,
       "coin": "CLANKER",
       "first_candle": "down",
       "h1": -4.9,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": -0.2,
+      "status": "false",
       "time_utc": "2026-12-13 23:30"
     },
     {
@@ -2319,11 +2319,11 @@
   ],
   "since": "2026-10-25",
   "summary": {
-    "false": 77,
+    "false": 78,
     "false_per_real": 0.68,
-    "known": 191,
+    "known": 192,
     "real": 114,
     "total": 193
   },
-  "updated_at": "2026-12-14T04:00:01+00:00"
+  "updated_at": "2026-12-14T05:00:01+00:00"
 }
