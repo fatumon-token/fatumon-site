@@ -5,7 +5,7 @@
       "burst_24h": null,
       "burst_4h": null,
       "coin": "CLANKER",
-      "first_candle": null,
+      "first_candle": "down",
       "h1": null,
       "h24": null,
       "h4": null,
@@ -2313,5 +2313,5 @@
     "real": 114,
     "total": 192
   },
-  "updated_at": "2026-12-14T00:00:01+00:00"
+  "updated_at": "2026-12-14T01:00:01+00:00"
 }
