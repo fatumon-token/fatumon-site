@@ -5,7 +5,7 @@
       "burst_24h": null,
       "burst_4h": null,
       "coin": "MOVR",
-      "first_candle": null,
+      "first_candle": "up",
       "h1": null,
       "h24": null,
       "h4": null,
@@ -17,7 +17,7 @@
       "burst_24h": null,
       "burst_4h": null,
       "coin": "TRUTH",
-      "first_candle": null,
+      "first_candle": "down",
       "h1": null,
       "h24": null,
       "h4": null,
@@ -25,12 +25,12 @@
       "time_utc": "2026-12-14 07:30"
     },
     {
-      "burst_1h": null,
+      "burst_1h": false,
       "burst_24h": null,
       "burst_4h": null,
       "coin": "WET",
       "first_candle": "up",
-      "h1": null,
+      "h1": -0.9,
       "h24": null,
       "h4": null,
       "status": "pending",
@@ -51,13 +51,13 @@
     {
       "burst_1h": false,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": false,
       "coin": "MOVR",
       "first_candle": "up",
       "h1": 2.2,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": -4.3,
+      "status": "false",
       "time_utc": "2026-12-14 03:30"
     },
     {
@@ -2367,11 +2367,11 @@
   ],
   "since": "2026-10-25",
   "summary": {
-    "false": 78,
-    "false_per_real": 0.68,
-    "known": 192,
+    "false": 79,
+    "false_per_real": 0.69,
+    "known": 193,
     "real": 114,
     "total": 197
   },
-  "updated_at": "2026-12-14T08:00:01+00:00"
+  "updated_at": "2026-12-14T09:00:01+00:00"
 }
