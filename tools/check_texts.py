@@ -138,6 +138,15 @@ QUESTIONABLE = [
     ("игра (заголовок?)", r"\bигр[аыеу]\b", I),
     ("snapshot",          r"\bснимок\b|\bsnapshot\b", I),
     ("эмиссия",           r"эмисси\w*", I),
+    # --- сайт без токена (решение Ивана 15.12.2026): ни слова о токене, сигналах, монетах-криптовалюте, 18+ на страницах ---
+    ("сайт v2: token/токен",   r"\btokens?\b|токен\w*|\bFTMN\b|fatumon[._]token|fatumon_token", I),
+    ("сайт v2: coin",          r"\bcoins?\b(?!\s+(?:has|have)\b)", I),
+    ("сайт v2: сигналы",       r"\bsignals?\b|сигнал\w*", I),
+    ("сайт v2: журнал сигналов", r"журнал\w*\s+сигнал\w*|signal\s+journal", I),
+    ("сайт v2: игра на прогнозах", r"игр\w*\s+на\s+прогноз\w*|prediction\s+game", I),
+    ("сайт v2: биржи/монеты",  r"\b\d+\s*(?:бирж\w*|exchanges)\b|\b\d+\s*монет\w*", I),
+    ("сайт v2: 18+",           r"\b18\+", 0),
+    ("сайт v2: X/GitHub",      r"x\.com/|twitter\.com/|github\.com/", I),
 ]
 
 TEXT_ATTRS = {"content", "alt", "title", "aria-label", "placeholder"}
@@ -162,6 +171,12 @@ LEGAL_ALLOWED_LABELS = {
     "инвестиция фонда", "ATH/капитализация/pump", "hold-to-earn/фарм", "ранние инвесторы/presale",
     "без риска", "FOMO", "limited time", "токен и выручка", "повысим ценность",
 }
+
+# Сайт v2 (15.12.2026: игра + Трейдер, без токена). Старые правила писались против рекламы токена («цена токена»,
+# «валюта», «инвестиции», год). На новом сайте эти слова стоят в описании Трейдера («график цены», «акции, золото, товары» —
+# формулировка Ивана), в отказе от ответственности («не инвестиционный совет», «игровая валюта не имеет денежной
+# стоимости») и в строке «© 2026». Такие совпадения не считаются ошибкой, но выводятся в отчёте строкой на страницу.
+SITE_V2_ALLOWED_LABELS = {"price", "цена", "монета/валюта", "дата (год)", "инвестиции", "ценная бумага"}
 
 # Белый список: исключения, согласованные координатором. Каждое выводится в отчёте
 # отдельной строкой «исключение: …», чтобы его нельзя было пропустить.
@@ -235,6 +250,10 @@ def main(argv):
             if not isinstance(val, str):
                 continue
             hits = scan_text(val, rules)
+            v2 = [h for h in hits if h[0] in SITE_V2_ALLOWED_LABELS]
+            if v2:
+                exceptions.append((jf.relative_to(site).as_posix(), key, "сайт v2: " + ", ".join(f"{f} [{l}]" for l, f in v2)))
+            hits = [h for h in hits if h[0] not in SITE_V2_ALLOWED_LABELS]
             if hits and (key in WHITELIST or val in WHITELIST):
                 exceptions.append((jf.relative_to(site).as_posix(), key, WHITELIST.get(key) or WHITELIST.get(val)))
                 continue
@@ -265,7 +284,7 @@ def main(argv):
         if any(part in ("node_modules", ".git") for part in hf.parts):
             continue
         rel = hf.relative_to(site).as_posix()
-        is_legal = rel in LEGAL_PAGES
+        is_legal = rel in LEGAL_PAGES or rel.startswith(("terms/", "privacy/"))
         p = TextExtractor()
         p.feed(hf.read_text(encoding="utf-8"))
         for line, text in p.items:
@@ -274,6 +293,10 @@ def main(argv):
                 exceptions.append((rel, f"строка {line}", WHITELIST[text]))
                 continue
             for label, found in hits:
+                if label in SITE_V2_ALLOWED_LABELS and not is_legal:
+                    legal_summary.setdefault(rel, {}).setdefault(label, 0)
+                    legal_summary[rel][label] += 1
+                    continue
                 if is_legal and label in LEGAL_ALLOWED_LABELS:
                     legal_summary.setdefault(rel, {}).setdefault(label, 0)
                     legal_summary[rel][label] += 1
@@ -281,7 +304,10 @@ def main(argv):
                 rows.append((rel, f"строка {line}", f"{found}  [{label}]"))
     for rel, labels in legal_summary.items():
         desc = ", ".join(f"{k}×{v}" for k, v in sorted(labels.items(), key=lambda kv: -kv[1]))
-        exceptions.append((rel, "юр. контекст", f"допустимые метки в тексте условий/политики (отрицания, ссылки на регламенты): {desc}"))
+        if rel.startswith(("terms/", "privacy/")):
+            exceptions.append((rel, "юр. контекст", f"допустимые метки в тексте условий/политики (отрицания, ссылки на регламенты): {desc}"))
+        else:
+            exceptions.append((rel, "сайт v2", f"слова описания Трейдера и отказа от ответственности (SITE_V2_ALLOWED_LABELS): {desc}"))
 
     for f, where, why in exceptions:
         print(f"исключение: {f} · {where} · {why}")

@@ -1,4 +1,4 @@
-/* Fatumon — витрина. Без сборки, без зависимостей. */
+/* Fatumon — сайт. Без сборки, без зависимостей. Английский — основной язык (решение Ивана 15.12.2026). */
 (function () {
   'use strict';
 
@@ -7,8 +7,7 @@
   var REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var DICT = {};
   var CONFIG = {};   // config.json: числа, которые правятся руками (например, game.languages)
-  var LANG = 'ru';
-  var updatedAt = null;
+  var LANG = 'en';
 
   /* ---------- i18n ---------- */
   function detectLang() {
@@ -22,7 +21,6 @@
       if (s === 'ru' || s === 'en') return s;
     } catch (e) {}
     var n = (navigator.language || '').toLowerCase();
-    if (!n) return 'ru';
     return n.indexOf('ru') === 0 ? 'ru' : 'en';
   }
 
@@ -88,7 +86,6 @@
       if (!blk || !blk.hidden) el.id = name;
       else if (el.id === name) el.removeAttribute('id');
     });
-    renderUpdated();
     document.dispatchEvent(new CustomEvent('fatumon:lang'));
   }
 
@@ -260,189 +257,6 @@
     });
   }
 
-  /* ---------- счётчики (пиксельные экранчики) ---------- */
-  function pad2(n) { return (n < 10 ? '0' : '') + n; }
-
-  function renderUpdated() {
-    var el = document.querySelector('[data-stats-updated]');
-    if (!el || !updatedAt) return;
-    var d = new Date(updatedAt);
-    if (isNaN(d.getTime())) return;
-    el.textContent = 'updated ' + pad2(d.getUTCHours()) + ':' + pad2(d.getUTCMinutes()) + ' UTC';
-  }
-
-  function initStats() {
-    var els = document.querySelectorAll('[data-stat]');
-    if (!els.length) return;
-    var current = {};   // текущее показанное значение по ключу
-    var timers = {};    // идущие анимации по ключу
-    var started = false;
-
-    els.forEach(function (el) {
-      current[el.getAttribute('data-stat')] = 0;
-      el.textContent = '0';
-    });
-
-    function fetchStats() {
-      var stamp = Math.floor(Date.now() / 3600000);
-      return fetch(new URL('stats.json?t=' + stamp, ROOT).href, { cache: 'no-cache' })
-        .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
-        .then(function (d) {
-          if (d && d.updated_at) { updatedAt = d.updated_at; renderUpdated(); }
-          return d;
-        })
-        .catch(function () { return null; });
-    }
-
-    // «пробег» табло: дискретные шаги, ~24 обновления в секунду
-    function runTo(el, key, target) {
-      if (timers[key]) { cancelAnimationFrame(timers[key]); timers[key] = 0; }
-      var from = current[key] || 0;
-      if (REDUCED || from === target) {
-        current[key] = target; el.textContent = String(target); return;
-      }
-      var dur = Math.min(2000, 900 + Math.abs(target - from) * 2);
-      var t0 = 0, lastShown = null;
-      function step(now) {
-        if (!t0) t0 = now;
-        var p = Math.min(1, (now - t0) / dur);
-        var e = 1 - Math.pow(1 - p, 2.2);
-        var frames = Math.floor(p * dur / 42);          // дискретный шаг ~42 мс
-        var v = Math.round(from + (target - from) * e);
-        if (frames !== lastShown || p >= 1) {
-          el.textContent = String(p >= 1 ? target : v);
-          lastShown = frames;
-        }
-        if (p < 1) timers[key] = requestAnimationFrame(step);
-        else { timers[key] = 0; current[key] = target; }
-      }
-      timers[key] = requestAnimationFrame(step);
-    }
-
-    function applyData(data) {
-      els.forEach(function (el) {
-        var key = el.getAttribute('data-stat');
-        var fallback = parseInt(el.getAttribute('data-fallback') || '0', 10) || 0;
-        var v = data && typeof data[key] === 'number' ? Math.round(data[key]) : fallback;
-        runTo(el, key, v);
-      });
-    }
-
-    function start() {
-      if (started) return;
-      started = true;
-      Promise.race([fetchStats(), new Promise(function (res) { setTimeout(function () { res(null); }, 1500); })])
-        .then(applyData);
-    }
-
-    function refresh() {
-      if (!started || document.hidden) return;
-      fetchStats().then(function (d) { if (d) applyData(d); });
-    }
-
-    var box = document.querySelector('.stats') || els[0];
-    if ('IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (entries) {
-        if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); start(); }
-      }, { threshold: 0.2 });
-      io.observe(box);
-    } else {
-      start();
-    }
-
-    // раз в час и при возврате на вкладку — подхватить новый stats.json без перезагрузки
-    setInterval(refresh, 60 * 60 * 1000);
-    document.addEventListener('visibilitychange', function () { if (!document.hidden) refresh(); });
-  }
-
-  /* ---------- журнал сигналов (/journal) ---------- */
-  function initJournal() {
-    var tbody = document.querySelector('[data-journal-rows]');
-    if (!tbody) return;
-    var data = null;
-
-    function esc(s) {
-      return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; });
-    }
-    // ход за окно: модуль + стрелка направления; ✓ и зелёный — только если в окне был всплеск
-    function move(v, burst) {
-      if (typeof v !== 'number') return { html: '<span class="na">…</span>', cls: 'na' };
-      var s;
-      try {
-        s = new Intl.NumberFormat(LANG, { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(Math.abs(v));
-      } catch (e) { s = Math.abs(v).toFixed(1); }
-      var arrow = v > 0 ? '↑' : (v < 0 ? '↓' : '');
-      var mark = burst === true
-        ? '<span class="tick" title="' + esc(label('journal.burst', 'всплеск в этом окне')) + '">✓</span> ' : '';
-      return { html: '<span class="mv">' + mark + '<span class="dir">' + arrow + '</span>' + s + '%</span>', cls: burst === true ? 'burst' : 'calm' };
-    }
-    function label(key, fb) { return t(key) || fb; }
-
-    function render() {
-      var cells = document.querySelectorAll('[data-jstat]');
-      if (!data || !data.summary || !Array.isArray(data.signals)) {
-        cells.forEach(function (c) { c.textContent = '—'; });
-        tbody.innerHTML = '<tr class="jempty"><td colspan="7">' + esc(label('journal.empty', 'Журнал обновляется')) + '</td></tr>';
-        return;
-      }
-      var sm = data.summary;
-      cells.forEach(function (c) {
-        var k = c.getAttribute('data-jstat');
-        var v = sm[k];
-        if (k === 'false_per_real') {
-          c.textContent = (typeof v === 'number' && sm.real > 0)
-            ? new Intl.NumberFormat(LANG, { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(v) : '—';
-        } else {
-          c.textContent = typeof v === 'number' ? String(v) : '—';
-        }
-      });
-      if (!data.signals.length) {
-        tbody.innerHTML = '<tr class="jempty"><td colspan="7">' + esc(label('journal.empty', 'Журнал обновляется')) + '</td></tr>';
-        return;
-      }
-      var L = {
-        time: label('journal.th.time', 'Время (UTC)'), coin: label('journal.th.coin', 'Пара'),
-        first: label('journal.th.first', 'Куда пошла'), h1: label('journal.th.h1', '1 ч'),
-        h4: label('journal.th.h4', '4 ч'), h24: label('journal.th.h24', '24 ч'), status: label('journal.th.status', 'Статус')
-      };
-      var html = '';
-      data.signals.forEach(function (s) {
-        var fc = s.first_candle === 'up'
-          ? '<span class="arrow" aria-label="' + esc(label('journal.first.up', 'вверх')) + '">▲</span>'
-          : s.first_candle === 'down'
-            ? '<span class="arrow" aria-label="' + esc(label('journal.first.down', 'вниз')) + '">▼</span>'
-            : '<span class="na">…</span>';
-        var st = s.status === 'real' || s.status === 'false' ? s.status : 'pending';
-        var badge = '<span class="jbadge ' + st + '">' + esc(label('journal.status.' + st, st)) + '</span>';
-        var p1 = move(s.h1, s.burst_1h), p4 = move(s.h4, s.burst_4h), p24 = move(s.h24, s.burst_24h);
-        html += '<tr>' +
-          '<td class="time jcell-head" data-label="' + esc(L.time) + '"><span>' + esc(s.time_utc || '') + '</span>' + badge + '</td>' +
-          '<td class="coin" data-label="' + esc(L.coin) + '">' + esc(s.coin || '') + '</td>' +
-          '<td data-label="' + esc(L.first) + '">' + fc + '</td>' +
-          '<td class="num ' + p1.cls + '" data-label="' + esc(L.h1) + '">' + p1.html + '</td>' +
-          '<td class="num ' + p4.cls + '" data-label="' + esc(L.h4) + '">' + p4.html + '</td>' +
-          '<td class="num ' + p24.cls + '" data-label="' + esc(L.h24) + '">' + p24.html + '</td>' +
-          '<td class="jstatus" data-label="' + esc(L.status) + '">' + badge + '</td>' +
-          '</tr>';
-      });
-      tbody.innerHTML = html;
-    }
-
-    function load() {
-      var stamp = Math.floor(Date.now() / 3600000);
-      return fetch(new URL('journal.json?t=' + stamp, ROOT).href, { cache: 'no-cache' })
-        .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
-        .then(function (d) { data = d; })
-        .catch(function () { data = null; })
-        .then(render);
-    }
-
-    load();
-    document.addEventListener('fatumon:lang', render);
-    setInterval(function () { if (!document.hidden) load(); }, 60 * 60 * 1000);
-    document.addEventListener('visibilitychange', function () { if (!document.hidden) load(); });
-  }
-
   /* ---------- маскот ---------- */
   function initMascot() {
     var svg = document.getElementById('mascot');
@@ -510,8 +324,6 @@
     initNav();
     initLang();
     initStars();
-    initStats();
-    initJournal();
     initMascot();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

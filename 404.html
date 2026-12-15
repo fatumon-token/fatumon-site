@@ -1,39 +1,86 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en" dir="ltr" class="i18n-loading">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Страница не найдена — Fatumon</title>
+<title data-i18n="notfound.title">Page not found — Fatumon</title>
+<meta name="description" content="This page does not exist or has moved." data-i18n-attr="content:notfound.text">
 <meta name="robots" content="noindex">
+<link rel="canonical" href="https://fatumon.com/">
+<meta property="og:title" content="Page not found — Fatumon" data-i18n-attr="content:notfound.title">
+<meta property="og:description" content="This page does not exist or has moved." data-i18n-attr="content:notfound.text">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fatumon.com/">
+<meta property="og:site_name" content="Fatumon">
+<meta property="og:image" content="https://fatumon.com/assets/brand/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fatumon logo" data-i18n-attr="content:common.og.alt">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://fatumon.com/assets/brand/og-image.png">
+<meta name="theme-color" content="#060912">
 <link rel="icon" href="/assets/brand/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/assets/brand/logo.svg">
-<style>
-  html,body{margin:0;min-height:100vh;background:#060912;color:#F4F6FF;font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
-  body{display:flex;align-items:center;justify-content:center;text-align:center;padding:24px}
-  .tag{font-family:ui-monospace,Consolas,monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#e0bf88}
-  h1{font-size:28px;margin:12px 0 8px}
-  p{color:rgba(214,222,244,.72);margin:0 0 18px}
-  a{color:#e0bf88}
-</style>
-<script>
-  (function () {
-    var root = /github\.io$/i.test(location.hostname) ? '/fatumon-site/' : '/';
-    var lang = new URLSearchParams(location.search).get('lang');
-    var to = root + (lang ? '?lang=' + encodeURIComponent(lang) : '');
-    document.addEventListener('DOMContentLoaded', function () {
-      var a = document.getElementById('home');
-      if (a) a.setAttribute('href', to);
-    });
-    setTimeout(function () { location.replace(to); }, 400);
-  })();
-</script>
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+<noscript><style>html.i18n-loading body{visibility:visible}</style></noscript>
 </head>
-<body>
-  <div>
-    <div class="tag">// 404</div>
-    <h1>Такой страницы нет</h1>
-    <p>Переходим на главную…</p>
-    <a id="home" href="/">На главную</a>
+<body data-page="404">
+
+<div class="bg" aria-hidden="true">
+  <div class="blob blob-violet"></div>
+  <div class="blob blob-blue"></div>
+  <div class="blob blob-pink"></div>
+  <canvas id="stars"></canvas>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="/"><img src="/assets/brand/logo.svg" alt="" width="28" height="28"><span>Fatumon</span></a>
+    <nav class="nav" id="nav" aria-label="Main navigation" data-i18n-attr="aria-label:common.nav.label">
+      <a href="/" data-nav="home" data-i18n="common.nav.home">Home</a>
+      <a href="/games/" data-nav="games" data-i18n="common.nav.games">Game</a>
+      <a href="/trader/" data-nav="trader" data-i18n="common.nav.trader">Trader</a>
+      <a href="/about/" data-nav="about" data-i18n="common.nav.about">About</a>
+      <a href="/contact/" data-nav="contact" data-i18n="common.nav.contact">Contact</a>
+    </nav>
+    <div class="head-tools">
+      <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:common.lang.label">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <span aria-hidden="true">|</span>
+        <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+      </div>
+      <button type="button" class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-i18n-attr="aria-label:common.burger">
+        <svg class="ic-open" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 5h14M3 10h14M3 15h14"/></svg>
+        <svg class="ic-close" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l10 10M15 5L5 15"/></svg>
+      </button>
+    </div>
   </div>
+</header>
+
+<main>
+  <section class="wrap page-head" style="min-height:50vh">
+    <span class="tag">// 404</span>
+    <h1 data-i18n="notfound.h1">Page not found</h1>
+    <p class="lead" data-i18n="notfound.text">This page does not exist or has moved.</p>
+    <div class="hero-actions" style="margin-top:20px"><a class="btn btn-primary" href="/" data-i18n="notfound.home">To the home page</a></div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <div class="foot-links">
+      <a href="/terms/" data-i18n="common.footer.terms">Terms of Use</a>
+      <a href="/privacy/" data-i18n="common.footer.privacy">Privacy Policy</a>
+      <a href="/delete-account/" data-i18n="common.footer.delete">Delete account</a>
+      <a href="/contact/" data-i18n="common.footer.contact">Contact</a>
+      <a href="mailto:support@fatumon.com">support@fatumon.com</a>
+    </div>
+    <div class="copy" data-i18n="common.footer.copy">© 2026 Lisarium Technologies Limited · Fatumon</div>
+  </div>
+  <div class="wrap"><p class="foot-disclaimer" data-i18n="common.footer.disclaimer">Fatumon games are for entertainment; in-game currency has no cash value. Fatumon Trader is an educational tool and is not financial advice.</p></div>
+</footer>
+
 </body>
 </html>

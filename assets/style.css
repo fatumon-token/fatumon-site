@@ -713,3 +713,28 @@ a.card:hover { transform: translateY(-2px); border-color: var(--gold); color: in
   .blob, .tl-item.now::before { animation: none !important; }
   .btn, a.card, .mascot .eye { transition: none !important; }
 }
+
+/* ---------- версия 2 (15.12.2026): два продукта, страница игры, юридические языки ---------- */
+.products { align-items: stretch; }
+.product { display: flex; flex-direction: column; gap: 14px; }
+.product h2 { font-size: clamp(26px, 3vw, 34px); }
+.product p { color: var(--muted); font-size: 17px; }
+.product .hero-actions { margin-top: auto; }
+.product .home-games-icons { margin: 4px 0; }
+.game-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.game-card { display: grid; grid-template-columns: 72px 1fr; gap: 14px; align-items: center; }
+.game-card img { width: 72px; height: 72px; border-radius: 16px; }
+.game-card h3 { font-size: 18px; margin-bottom: 4px; }
+.game-card p { font-size: 15px; color: var(--muted); }
+.legal-langs { margin-top: 14px; font-size: 14px; color: var(--muted); line-height: 1.8; }
+.legal-langs a { color: var(--text); }
+.legal-card[dir="rtl"] ul { padding-left: 0; padding-right: 20px; }
+.trader-note { margin-top: 18px; padding-left: 14px; border-left: 2px solid var(--gold); color: var(--muted); font-size: 15px; }
+@media (max-width: 960px) { .game-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .game-grid { grid-template-columns: 1fr; } .products { grid-template-columns: 1fr; } }
+.hero .lead + .hero-actions { margin-top: 26px; }
+.block > h2 + .list, .block > h2 + p { margin-top: 14px; }
+.trader-art { width: 100%; height: auto; max-height: 260px; margin: 6px 0 4px; border-radius: 14px;
+  background: radial-gradient(rgba(255,255,255,.05) 1px, transparent 1.2px) 0 0 / 6px 6px, linear-gradient(180deg, #05070F, #03040A);
+  border: 1px solid rgba(255,255,255,.10); }
+.legal-card h2:not(:first-child) { margin-top: 26px; }
