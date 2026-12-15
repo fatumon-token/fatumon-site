@@ -74,12 +74,12 @@
     },
     {
       "burst_1h": false,
-      "burst_24h": null,
+      "burst_24h": false,
       "burst_4h": false,
       "coin": "CLANKER",
       "first_candle": "down",
       "h1": -4.9,
-      "h24": null,
+      "h24": -6.4,
       "h4": -0.2,
       "status": "false",
       "time_utc": "2026-12-13 23:30"
@@ -2385,5 +2385,5 @@
     "real": 118,
     "total": 198
   },
-  "updated_at": "2026-12-15T00:00:01+00:00"
+  "updated_at": "2026-12-15T01:00:01+00:00"
 }
