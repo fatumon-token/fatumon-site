@@ -3,13 +3,13 @@
     {
       "burst_1h": true,
       "burst_24h": null,
-      "burst_4h": null,
+      "burst_4h": true,
       "coin": "AIA",
       "first_candle": "down",
       "h1": -10.5,
       "h24": null,
-      "h4": null,
-      "status": "pending",
+      "h4": -6.5,
+      "status": "real",
       "time_utc": "2026-12-15 08:15"
     },
     {
@@ -2392,10 +2392,10 @@
   "since": "2026-10-25",
   "summary": {
     "false": 80,
-    "false_per_real": 0.68,
-    "known": 198,
-    "real": 118,
+    "false_per_real": 0.67,
+    "known": 199,
+    "real": 119,
     "total": 199
   },
-  "updated_at": "2026-12-15T12:00:01+00:00"
+  "updated_at": "2026-12-15T13:00:02+00:00"
 }
