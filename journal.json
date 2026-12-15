@@ -62,12 +62,12 @@
     },
     {
       "burst_1h": false,
-      "burst_24h": null,
+      "burst_24h": true,
       "burst_4h": false,
       "coin": "MOVR",
       "first_candle": "up",
       "h1": 2.2,
-      "h24": null,
+      "h24": -3.8,
       "h4": -4.3,
       "status": "false",
       "time_utc": "2026-12-14 03:30"
@@ -2385,5 +2385,5 @@
     "real": 118,
     "total": 198
   },
-  "updated_at": "2026-12-15T04:00:01+00:00"
+  "updated_at": "2026-12-15T05:00:01+00:00"
 }
