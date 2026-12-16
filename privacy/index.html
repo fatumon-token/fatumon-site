@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="../assets/style.css">
 <script src="../assets/app.js" defer></script>
 <noscript><style>html.i18n-loading body{visibility:visible}</style></noscript>
-<script>(function(){var q=new URLSearchParams(location.search).get('lang');var ok=["ru", "he", "es", "pt-BR", "tr", "id", "vi", "hi", "fa", "ar"];if(q&&ok.indexOf(q)>=0)location.replace(q+'/'+location.hash);})();</script>
+<script>(function(){var q=new URLSearchParams(location.search).get('lang');var ok=["ru", "he", "es", "pt-BR", "tr", "id", "vi", "hi", "fa", "ar"];if(q&&ok.indexOf(q)>=0){if(q==='ru'){try{localStorage.setItem('lang',q)}catch(e){}}location.replace(q+'/'+location.hash);}})();</script>
 </head>
 <body data-page="privacy">
 
