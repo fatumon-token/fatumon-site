@@ -115,5 +115,8 @@
   "notfound.h1": "Страница не найдена",
   "notfound.text": "Такой страницы нет или она переехала.",
   "notfound.home": "На главную",
-  "legal.langs": "Другие языки:"
+  "legal.langs": "Другие языки:",
+  "chart.resistance": "сопротивление",
+  "chart.support": "поддержка",
+  "chart.pattern": "фигура"
 }

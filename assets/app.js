@@ -184,7 +184,29 @@
     var raf = 0;
     var pausedAt = 0;
 
+    // Не рисовать звёзды поверх заголовков и текста шапки (замечание 16.12): прямоугольники текста в координатах окна
+    var KEEP = 'h1, h2, .tag, .lead, .page-head p, .hero p, .hero-lines li';
+    var PAD = 12, boxes = [], boxesDirty = true;
+    function measure() {
+      boxes = [];
+      document.querySelectorAll(KEEP).forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        if (r.bottom < -PAD || r.top > H + PAD || !r.width) return;
+        boxes.push([r.left - PAD, r.top - PAD, r.right + PAD, r.bottom + PAD]);
+      });
+      boxesDirty = false;
+    }
+    function hidden(x, y) {
+      for (var k = 0; k < boxes.length; k++) {
+        var q = boxes[k];
+        if (x > q[0] && x < q[2] && y > q[1] && y < q[3]) return true;
+      }
+      return false;
+    }
+    window.addEventListener('scroll', function () { boxesDirty = true; }, { passive: true });
+
     function resize() {
+      boxesDirty = true;
       W = window.innerWidth; H = window.innerHeight;
       canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -200,20 +222,24 @@
     }
 
     function drawStatic() {
+      measure();
       ctx.clearRect(0, 0, W, H);
       ctx.fillStyle = '#DCE7FF';
       for (var i = 0; i < N; i++) {
         var a = Math.random() * Math.PI * 2;
         var r = Math.sqrt(Math.random()) * R * 0.95;
+        var sx = CX + Math.cos(a) * r, sy = CY + Math.sin(a) * r;
+        if (hidden(sx, sy)) continue;
         ctx.globalAlpha = 0.35 + Math.random() * 0.55;
         ctx.beginPath();
-        ctx.arc(CX + Math.cos(a) * r, CY + Math.sin(a) * r, (2 + Math.random()) / 2, 0, Math.PI * 2);
+        ctx.arc(sx, sy, (2 + Math.random()) / 2, 0, Math.PI * 2);
         ctx.fill();
       }
       ctx.globalAlpha = 1;
     }
 
     function frame(now) {
+      if (boxesDirty) measure();
       ctx.clearRect(0, 0, W, H);
       ctx.fillStyle = '#DCE7FF';
       for (var i = 0; i < N; i++) {
@@ -223,6 +249,7 @@
         var e = 0.03 + p * p * 0.97;                 // ускорение к краю
         var x = CX + Math.cos(s.a) * e * R;
         var y = CY + Math.sin(s.a) * e * R;
+        if (hidden(x, y)) continue;                  // за текстом шапки звезду не рисуем
         var scale = 0.6 + p * 1.0;                   // .6 → 1.6
         ctx.globalAlpha = Math.min(1, p / 0.18);     // появление из прозрачности
         ctx.beginPath();

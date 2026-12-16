@@ -115,5 +115,8 @@
   "notfound.h1": "Page not found",
   "notfound.text": "This page does not exist or has moved.",
   "notfound.home": "To the home page",
-  "legal.langs": "Other languages:"
+  "legal.langs": "Other languages:",
+  "chart.resistance": "resistance",
+  "chart.support": "support",
+  "chart.pattern": "pattern"
 }
