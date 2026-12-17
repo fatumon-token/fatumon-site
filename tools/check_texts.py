@@ -3,7 +3,7 @@
 Проверка публичных текстов сайта Fatumon на стоп-слова.
 
 Запуск (из C:\\claude\\token):
-    python -I site/tools/check_texts.py            # все i18n/*.json и *.html
+    python -I site/tools/check_texts.py            # все docs/i18n/*.json и docs/**/*.html + README.md
     python -I site/tools/check_texts.py --strict   # то же, но и слова «под вопросом»
 
 Проходит i18n/ru.json, i18n/en.json (значения), README.md (без ссылок и тегов)
@@ -239,7 +239,8 @@ def main(argv):
     except Exception:
         pass
     strict = "--strict" in argv
-    site = Path(__file__).resolve().parent.parent
+    repo = Path(__file__).resolve().parent.parent
+    site = repo / "docs"          # 17.12.2026: публикуется только docs/; README.md — в корне репозитория
     rules = compiled(STOP_WORDS + (QUESTIONABLE if strict else []))
     rows = []  # (file, where, found)
     exceptions = []  # (file, where, пояснение)
@@ -260,7 +261,7 @@ def main(argv):
             for label, found in hits:
                 rows.append((jf.relative_to(site).as_posix(), key, f"{found}  [{label}]"))
 
-    readme = site / "README.md"
+    readme = repo / "README.md"
     if readme.exists():
         in_code = False
         for n, line in enumerate(readme.read_text(encoding="utf-8").splitlines(), 1):

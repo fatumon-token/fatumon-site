@@ -5,7 +5,10 @@
 Запуск (из C:\\claude\\token\\site):
     python -I tools/build_site.py [--effective 2026-12-16]
 
-Пишет: index.html, games/, trader/, about/, contact/, delete-account/, terms/ (+ terms/<язык>/),
+ВНИМАНИЕ (17.12.2026): сборщик отстаёт от ручных правок HTML и i18n от 16–17.12 (возраст 13+, страница удаления
+аккаунта и др.). Не запускать без сверки: перезапись вернёт старые тексты. Пишет в docs/ (папка публикации).
+
+Пишет в docs/: index.html, games/, trader/, about/, contact/, delete-account/, terms/ (+ terms/<язык>/),
 privacy/ (+ privacy/<язык>/), 404.html, i18n/en.json, i18n/ru.json.
 Тексты страниц — словарь T ниже (английский — в HTML, русский — в i18n/ru.json; переключатель EN | RU).
 Условия и Политика — C:\\claude\\token\\docs\\legal\\site-v1\\<doc>.<lang>.md (английская версия главная), по странице на язык.
@@ -18,9 +21,11 @@ import json
 import re
 from pathlib import Path
 
-SITE = Path(__file__).resolve().parent.parent
+REPO = Path(__file__).resolve().parent.parent      # корень репозитория fatumon-site
+# 17.12.2026: публикуется только папка docs/ (GitHub Pages → Branch main, folder /docs). tools/ и README — вне неё.
+SITE = REPO / "docs"
 # исходники Условий и Политики — вне опубликованной папки (иначе .md с {effective} видны на сайте)
-LEGAL_SRC = SITE.parent / "docs" / "legal" / "site-v1"
+LEGAL_SRC = REPO.parent / "docs" / "legal" / "site-v1"
 PLAY_URL = "https://play.fatumon.com/"
 BOT_URL = "https://t.me/fatumon_bot"
 MAIL = "support@fatumon.com"
