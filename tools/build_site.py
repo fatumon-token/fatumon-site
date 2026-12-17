@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Сборка сайта fatumon.com (версия 2, 15.12.2026 — решение Ивана: два продукта, игра и Трейдер, без токена).
+Сборка сайта fatumon.com (версия 2, 15.12.2026 — решение Ивана: два продукта, игра и Трейдер).
 
 Запуск (из C:\\claude\\token\\site):
     python -I tools/build_site.py [--effective 2026-12-16]
@@ -9,7 +9,7 @@
 privacy/ (+ privacy/<язык>/), 404.html, i18n/en.json, i18n/ru.json.
 Тексты страниц — словарь T ниже (английский — в HTML, русский — в i18n/ru.json; переключатель EN | RU).
 Условия и Политика — C:\\claude\\token\\docs\\legal\\site-v1\\<doc>.<lang>.md (английская версия главная), по странице на язык.
-Старый сайт с токеном, дорожной картой и журналом — в архиве: тег archive-token-2026-12-15.
+Прежняя версия сайта (до 15.12.2026) хранится в архиве вне этой ветки.
 """
 import argparse
 import datetime as dt
@@ -84,9 +84,9 @@ T = {
                        "Бесплатно, в Telegram. Мобильные приложения готовятся."),
     "home.game.more": ("All about the game →", "Всё об игре →"),
     "home.trader.title": ("Fatumon Trader", "Fatumon Trader"),
-    "home.trader.text": ("Send a chart — crypto, stocks, gold or commodities — and get a clear explanation "
+    "home.trader.text": ("Send a chart of stocks, gold or commodities and get a clear explanation "
                          "with a marked-up picture: trend, key levels, candle patterns. For learning, not financial advice.",
-                         "Пришлите график — криптовалюта, акции, золото или товары — и получите понятное объяснение "
+                         "Пришлите график акций, золота или сырья и получите понятное объяснение "
                          "с размеченной картинкой: тренд, важные уровни, свечные фигуры. Для обучения, не финансовый совет."),
     "home.trader.more": ("What Trader will do →", "Что будет уметь Трейдер →"),
 
@@ -132,9 +132,9 @@ T = {
                     "Для обучения, не финансовый совет."),
     "trader.tag": ("// TRADER · IN DEVELOPMENT", "// ТРЕЙДЕР · В РАЗРАБОТКЕ"),
     "trader.h1": ("Fatumon Trader", "Fatumon Trader"),
-    "trader.lead": ("An app that reads price charts with you. Crypto, stocks, gold, commodities — send a chart and get a clear "
+    "trader.lead": ("An app that reads price charts with you. Stocks, gold, commodities — send a chart and get a clear "
                     "explanation of what it shows, with a picture where everything is marked.",
-                    "Приложение, которое читает графики цен вместе с вами. Криптовалюта, акции, золото, товары — пришлите график "
+                    "Приложение, которое читает графики цен вместе с вами. Акции, золото, сырьё — пришлите график "
                     "и получите понятное объяснение, что на нём видно, с картинкой, где всё отмечено."),
     "trader.art.alt": ("A price chart with a marked trend line and levels", "График цены с отмеченной линией тренда и уровнями"),
     "trader.how.title": ("How it will work", "Как это будет работать"),
