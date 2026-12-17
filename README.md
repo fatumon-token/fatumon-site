@@ -44,7 +44,8 @@ The site is static, with no cookies and no trackers.
 ### Before publishing
 
 1. `python -I tools/check_texts.py` → 0 hits.
-2. The publish folder holds only pages and assets: no `.py`, `.md`, `.bak*` or other working files inside `docs/`.
+2. The publish folder holds only pages and assets: no `.py`, `.bak*` or other working files inside `docs/`
+   (the font licence `docs/assets/fonts/LICENSES.md` stays next to the fonts on purpose).
 3. Switching the live site to this layout: merge into `main` **and** in the same step set Pages to `main` / `/docs`.
    With the old setting (`/` root) the site would show this README instead of the home page.
 
