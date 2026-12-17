@@ -108,7 +108,7 @@
   "delete.mail.1": "Write to support@fatumon.com with the subject “Delete my account”. Any email address will do. You do not need Telegram and you do not need to install the app.",
   "delete.mail.2": "Tell us how you play (guest, Google, Apple or Telegram), on which phone (Android or iPhone) and the name shown in your profile, if there is one.",
   "delete.mail.3": "A guest account is linked only to the app on your phone and has no name or email address. If the app has been removed, tell us roughly when you played. We will look for the account, but we may not be able to identify it.",
-  "delete.mail.4": "We reply from support@fatumon.com and may ask one question to find the account. We never ask for passwords.",
+  "delete.mail.4": "We reply by email and may ask one question to find the account. We never ask for passwords.",
   "delete.what.title": "What is deleted",
   "delete.what.1": "Your profile: name (if any), language and sign-in methods: the guest key of your phone, the Google or Apple link, the Telegram link and sessions.",
   "delete.what.2": "Game progress: levels, stars, gold coins, items, cards and rating positions.",
