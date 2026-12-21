@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="i18n-loading">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="home.title">Fatumon — candle hero games and a chart explainer</title>
+<meta name="description" content="Fatumon makes two things: quick games with candle heroes, playable now in Telegram, and Fatumon Trader, an app that explains price charts in plain words." data-i18n-attr="content:home.meta">
+<link rel="canonical" href="https://fatumon.com/">
+<meta property="og:title" content="Fatumon — candle hero games and a chart explainer" data-i18n-attr="content:home.title">
+<meta property="og:description" content="Fatumon makes two things: quick games with candle heroes, playable now in Telegram, and Fatumon Trader, an app that explains price charts in plain words." data-i18n-attr="content:home.meta">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fatumon.com/">
+<meta property="og:site_name" content="Fatumon">
+<meta property="og:image" content="https://fatumon.com/assets/brand/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fatumon logo" data-i18n-attr="content:common.og.alt">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://fatumon.com/assets/brand/og-image.png">
+<meta name="theme-color" content="#060912">
+<link rel="icon" href="assets/brand/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="assets/brand/logo.svg">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+<noscript><style>html.i18n-loading body{visibility:visible}</style></noscript>
+</head>
+<body data-page="home">
+
+<div class="bg" aria-hidden="true">
+  <div class="blob blob-violet"></div>
+  <div class="blob blob-blue"></div>
+  <div class="blob blob-pink"></div>
+  <canvas id="stars"></canvas>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="./"><img src="assets/brand/logo.svg" alt="" width="28" height="28"><span>Fatumon</span></a>
+    <nav class="nav" id="nav" aria-label="Main navigation" data-i18n-attr="aria-label:common.nav.label">
+      <a href="./" data-nav="home" data-i18n="common.nav.home">Home</a>
+      <a href="games/" data-nav="games" data-i18n="common.nav.games">Game</a>
+      <a href="trader/" data-nav="trader" data-i18n="common.nav.trader">Trader</a>
+      <a href="about/" data-nav="about" data-i18n="common.nav.about">About</a>
+      <a href="contact/" data-nav="contact" data-i18n="common.nav.contact">Contact</a>
+    </nav>
+    <div class="head-tools">
+      <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:common.lang.label">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <span aria-hidden="true">|</span>
+        <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+      </div>
+      <button type="button" class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-i18n-attr="aria-label:common.burger">
+        <svg class="ic-open" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 5h14M3 10h14M3 15h14"/></svg>
+        <svg class="ic-close" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l10 10M15 5L5 15"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <span class="tag" data-i18n="home.hero.tag">// FATUMON</span>
+      <h1 data-i18n="home.hero.title">Candle heroes, quick games and charts made clear.</h1>
+      <p class="lead" data-i18n="home.hero.lead">Fatumon makes two things. Games with candle heroes — play them now in Telegram. And Trader — an app that explains any price chart in plain words. Coming soon.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://play.fatumon.com/" target="_blank" rel="noopener" data-i18n="common.play">Play now</a>
+        <a class="btn btn-ghost" href="trader/" data-i18n="home.hero.trader">About Trader</a>
+      </div>
+    </div>
+    <div class="mascot">
+<svg id="mascot" viewBox="0 0 200 240" role="img" aria-label="Fatumon mascot — a green candle with eyes" data-i18n-attr="aria-label:common.mascot.alt">
+  <defs>
+    <linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4ADE80"/><stop offset=".6" stop-color="#22C55E"/><stop offset="1" stop-color="#15803D"/></linearGradient>
+    <linearGradient id="mw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4ADE80" stop-opacity=".2"/><stop offset=".5" stop-color="#4ADE80"/><stop offset="1" stop-color="#4ADE80" stop-opacity=".2"/></linearGradient>
+    <filter id="mglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect x="62" y="66" width="76" height="110" rx="16" fill="url(#mg)" opacity=".55" filter="url(#mglow)"/>
+  <rect x="97" y="14" width="6" height="56" rx="3" fill="url(#mw)"/>
+  <rect x="97" y="172" width="6" height="56" rx="3" fill="url(#mw)"/>
+  <rect x="62" y="66" width="76" height="110" rx="16" fill="url(#mg)"/>
+  <rect x="70" y="74" width="60" height="18" rx="9" fill="#BBF7D0" opacity=".35"/>
+  <g class="eye"><circle cx="85" cy="116" r="10" fill="#fff"/><g class="pupil"><circle cx="85" cy="116" r="4.6" fill="#052e16"/><circle cx="86.8" cy="114" r="1.4" fill="#fff"/></g></g>
+  <g class="eye"><circle cx="115" cy="116" r="10" fill="#fff"/><g class="pupil"><circle cx="115" cy="116" r="4.6" fill="#052e16"/><circle cx="116.8" cy="114" r="1.4" fill="#fff"/></g></g>
+  <path d="M92 140 q8 6 16 0" fill="none" stroke="#052e16" stroke-width="2.2" stroke-linecap="round" opacity=".8"/>
+</svg>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="grid-2 products">
+      <div class="card card-lg product">
+        <span class="status ok" data-i18n="common.now">Available now</span>
+        <h2 data-i18n="home.game.title">Fatumon Games</h2>
+        <p data-i18n="home.game.text">20+ quick games with candle heroes: arcade, puzzles, IQ challenges and the big Siege. Free to play in Telegram. Mobile apps are in preparation.</p>
+        <ul class="home-games-icons">
+        <li><img src="assets/games/icons/icon_siege.webp" alt="Candle Siege" width="256" height="256" loading="lazy"></li>
+        <li><img src="assets/games/icons/icon_runner3d.webp" alt="Candle Rush 3D" width="256" height="256" loading="lazy"></li>
+        <li><img src="assets/games/icons/icon_iqblocks.webp" alt="Fatumon IQ" width="256" height="256" loading="lazy"></li>
+        <li><img src="assets/games/icons/icon_rhythm.webp" alt="Candle Beat" width="256" height="256" loading="lazy"></li>
+        <li><img src="assets/games/icons/icon_match.webp" alt="Fatumon Match" width="256" height="256" loading="lazy"></li>
+        <li><img src="assets/games/icons/icon_jetpack.webp" alt="Candle Jet" width="256" height="256" loading="lazy"></li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://play.fatumon.com/" target="_blank" rel="noopener" data-i18n="common.play">Play now</a>
+          <a class="btn btn-ghost" href="games/" data-i18n="home.game.more">All about the game →</a>
+        </div>
+      </div>
+      <div class="card card-lg product">
+        <span class="status" data-i18n="common.soon">In development</span>
+        <h2 data-i18n="home.trader.title">Fatumon Trader</h2>
+        <p data-i18n="home.trader.text">Send a chart of stocks, gold or commodities and get a clear explanation with a marked-up picture: trend, key levels, candle patterns. For learning, not financial advice.</p>
+        <svg class="trader-art" viewBox="0 0 520 240" role="img" aria-label="A price chart with a marked trend line and levels" data-i18n-attr="aria-label:trader.art.alt">
+  <line x1="20" y1="62" x2="500" y2="62" stroke="#F472B6" stroke-width="1.5" stroke-dasharray="6 6" opacity=".8"/>
+  <line x1="20" y1="186" x2="500" y2="186" stroke="#4ADE80" stroke-width="1.5" stroke-dasharray="6 6" opacity=".8"/>
+  <line x1="40" y1="190" x2="470" y2="78" stroke="#E0BF88" stroke-width="2" opacity=".9"/>
+  <g stroke-width="2">
+    <g stroke="#EF4444" fill="#EF4444"><line x1="60" y1="150" x2="60" y2="196"/><rect x="53" y="160" width="14" height="26" rx="2"/></g>
+    <g stroke="#22C55E" fill="#22C55E"><line x1="95" y1="140" x2="95" y2="192"/><rect x="88" y="150" width="14" height="32" rx="2"/></g>
+    <g stroke="#22C55E" fill="#22C55E"><line x1="130" y1="126" x2="130" y2="170"/><rect x="123" y="134" width="14" height="28" rx="2"/></g>
+    <g stroke="#EF4444" fill="#EF4444"><line x1="165" y1="128" x2="165" y2="176"/><rect x="158" y="138" width="14" height="24" rx="2"/></g>
+    <g stroke="#22C55E" fill="#22C55E"><line x1="200" y1="112" x2="200" y2="166"/><rect x="193" y="120" width="14" height="36" rx="2"/></g>
+    <g stroke="#22C55E" fill="#22C55E"><line x1="235" y1="98" x2="235" y2="140"/><rect x="228" y="104" width="14" height="28" rx="2"/></g>
+    <g stroke="#EF4444" fill="#EF4444"><line x1="270" y1="100" x2="270" y2="150"/><rect x="263" y="108" width="14" height="30" rx="2"/></g>
+    <g stroke="#22C55E" fill="#22C55E"><line x1="305" y1="86" x2="305" y2="138"/><rect x="298" y="94" width="14" height="36" rx="2"/></g>
+    <g stroke="#22C55E" fill="#22C55E"><line x1="340" y1="70" x2="340" y2="118"/><rect x="333" y="78" width="14" height="30" rx="2"/></g>
+    <g stroke="#EF4444" fill="#EF4444"><line x1="375" y1="60" x2="375" y2="112"/><rect x="368" y="68" width="14" height="30" rx="2"/></g>
+    <g stroke="#22C55E" fill="#22C55E"><line x1="410" y1="64" x2="410" y2="108"/><rect x="403" y="72" width="14" height="26" rx="2"/></g>
+  </g>
+  <circle cx="375" cy="66" r="18" fill="none" stroke="#E0BF88" stroke-width="2"/>
+  <g font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">
+    <text x="24" y="54" fill="#F472B6" data-i18n="chart.resistance">resistance</text><text x="24" y="206" fill="#4ADE80" data-i18n="chart.support">support</text><text x="398" y="40" fill="#E0BF88" data-i18n="chart.pattern">pattern</text>
+  </g>
+</svg>
+        <div class="hero-actions">
+          <a class="btn btn-ghost" href="trader/" data-i18n="home.trader.more">What Trader will do →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <div class="foot-links">
+      <a href="terms/" data-i18n="common.footer.terms">Terms of Use</a>
+      <a href="privacy/" data-i18n="common.footer.privacy">Privacy Policy</a>
+      <a href="delete-account/" data-i18n="common.footer.delete">Delete account</a>
+      <a href="contact/" data-i18n="common.footer.contact">Contact</a>
+      <a href="mailto:support@fatumon.com">support@fatumon.com</a>
+    </div>
+    <div class="copy" data-i18n="common.footer.copy">© 2026 Lisarium Technologies Limited · Fatumon</div>
+  </div>
+  <div class="wrap"><p class="foot-disclaimer" data-i18n="common.footer.disclaimer">Fatumon games are for entertainment; in-game currency has no cash value. Fatumon Trader is an educational tool and is not financial advice.</p></div>
+</footer>
+
+</body>
+</html>
