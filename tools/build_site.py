@@ -685,7 +685,11 @@ def write(rel, text):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--effective", default=dt.date.today().isoformat(), help="дата вступления Условий и Политики (ГГГГ-ММ-ДД)")
+    ap.add_argument("--force-outdated", action="store_true", help="run although the texts here are older than docs/")
     a = ap.parse_args()
+    if not a.force_outdated:
+        # 21.12.2026: docs/ was edited by hand after this generator (delete-account, 13+ terms). A full run would undo that.
+        ap.error("texts in this script are older than docs/; edit docs/ and i18n/*.json directly")
     eff = dt.date.fromisoformat(a.effective)
     done = [write("index.html", build_home()), write("games/index.html", build_games()), write("trader/index.html", build_trader()),
             write("about/index.html", build_about()), write("contact/index.html", build_contact()),
