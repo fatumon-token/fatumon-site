@@ -95,6 +95,8 @@
 
   function applyDict() {
     html.setAttribute('lang', LANG);
+    // строка интерфейса внутри блока на языке документа (шапка Условий/Политики): свой lang = язык интерфейса (FTM-062)
+    document.querySelectorAll('[data-ui-lang]').forEach(function (el) { el.setAttribute('lang', LANG); });
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       var v = t(el.getAttribute('data-i18n'));
       if (v != null) el.textContent = v;

@@ -411,6 +411,8 @@ a.card:hover { transform: translateY(-2px); border-color: var(--gold); color: in
 .legal-langs { margin-top: 14px; font-size: 14px; color: var(--muted); line-height: 1.8; }
 .legal-langs a { color: var(--text); }
 .legal-card[dir="rtl"] ul { padding-left: 0; padding-right: 20px; }
+/* метка «// TERMS» на английском (lang=en, dir=ltr) в шапке документа на иврите, фарси, арабском — у правого края, как заголовок */
+.page-head[dir="rtl"] .tag[dir="ltr"] { text-align: right; }
 .trader-note { margin-top: 18px; padding-left: 14px; border-left: 2px solid var(--gold); color: var(--muted); font-size: 15px; }
 @media (max-width: 960px) { .game-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .game-grid { grid-template-columns: 1fr; } .products { grid-template-columns: 1fr; } }

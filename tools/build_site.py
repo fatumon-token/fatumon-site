@@ -201,7 +201,7 @@ T = {
     "delete.lead": ("You can ask us to delete your Fatumon account and all data linked to it at any time.",
                     "Вы можете попросить удалить аккаунт Fatumon и все связанные с ним данные — когда захотите."),
     "delete.how.title": ("How to ask", "Как попросить"),
-    "delete.how.1": (f"Write to {MAIL} with the subject “Delete my account”.", f"Напишите на {MAIL} с темой «Удалить аккаунт»."),
+    "delete.how.1": (f"Write to {MAIL} with the subject “Delete my account”.", f"Напишите на {MAIL} с темой письма «Delete my account»."),
     "delete.how.2": ("Include your Telegram username or the name you use in the game, so we can find the account.",
                      "Укажите имя пользователя Telegram или имя в игре, чтобы мы нашли аккаунт."),
     "delete.how.3": ("We may ask you to confirm the request from your Telegram account through the game bot.",
@@ -650,11 +650,11 @@ def build_legal(doc, lang, effective):
         (f'<b>{e(name)}</b>' if code == lang else f'<a href="{r}{doc}/{"" if code == "en" else code + "/"}" hreflang="{code}" lang="{code}">{e(name)}</a>')
         for code, name in LEGAL_LANGS if (LEGAL_SRC / f"{doc}.{code}.md").exists())
     dir_ = "rtl" if lang in RTL else "ltr"
-    body = f"""  <section class="wrap page-head narrow" dir="{dir_}">
-    <span class="tag">// {'TERMS' if doc == 'terms' else 'PRIVACY'}</span>
+    body = f"""  <section class="wrap page-head narrow" lang="{lang}" dir="{dir_}">
+    <span class="tag" lang="en" dir="ltr">// {'TERMS' if doc == 'terms' else 'PRIVACY'}</span>
     <h1>{e(title)}</h1>
     {meta_line.replace('<p>', '<p class="lead">')}
-    <p class="legal-langs"><span data-i18n="legal.langs">{e(T['legal.langs'][0])}</span> {others}</p>
+    <p class="legal-langs"><span data-i18n="legal.langs" data-ui-lang lang="en" dir="ltr">{e(T['legal.langs'][0])}</span> {others}</p>
   </section>
   <section class="wrap section narrow" style="padding-top:8px">
     <article class="card card-lg legal-card" lang="{lang}" dir="{dir_}">
