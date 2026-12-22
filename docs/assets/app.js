@@ -9,8 +9,48 @@
   var CONFIG = {};   // config.json: числа, которые правятся руками (например, game.languages)
   var LANG = 'en';
 
+  /* ---------- юридические документы (FTM-056, 22.12.2026) ----------
+     Условия и Политика лежат по языкам: /terms/ (английский), /terms/<lang>/ (переводы). Интерфейс сайта есть только
+     на EN и RU. Правила: ссылки «Условия» и «Политика» в подвале ведут на документ на языке страницы; на странице
+     документа шапка показывает язык документа, а переключатель EN | RU открывает этот же документ на выбранном языке. */
+  var DOC_KINDS = ['terms', 'privacy'];
+  var DOC_LANGS = ['en', 'ru', 'he', 'es', 'pt-BR', 'tr', 'id', 'vi', 'hi', 'fa', 'ar'];
+  var DOC = null, DOC_LANG = null;     // на странице документа: 'terms' | 'privacy' и язык текста
+  (function () {
+    var page = document.body && document.body.getAttribute('data-page');
+    if (DOC_KINDS.indexOf(page) < 0) return;
+    var art = document.querySelector('article.legal-card[lang]');
+    var l = art && art.getAttribute('lang');
+    if (DOC_LANGS.indexOf(l) < 0) return;
+    DOC = page; DOC_LANG = l;
+  })();
+
+  function docUrl(kind, lang) {
+    var l = DOC_LANGS.indexOf(lang) >= 0 ? lang : 'en';
+    return new URL(kind + '/' + (l === 'en' ? '' : l + '/'), ROOT).href;
+  }
+
+  // язык, который «нажат» в шапке: на странице документа — язык документа
+  function shownLang() { return DOC_LANG || LANG; }
+
+  // Переключатель и ссылки подвала на Условия/Политику. Вызывается сразу при старте (до загрузки словаря, чтобы
+  // ранний клик не увёл на английский документ) и после каждой смены языка.
+  function syncLangLinks() {
+    document.querySelectorAll('[data-lang]').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-lang') === shownLang() ? 'true' : 'false');
+    });
+    var docLang = DOC_LANG || LANG;
+    document.querySelectorAll('a[data-i18n="common.footer.terms"], a[data-i18n="common.footer.privacy"]').forEach(function (a) {
+      var kind = a.getAttribute('data-i18n') === 'common.footer.terms' ? 'terms' : 'privacy';
+      a.setAttribute('href', docUrl(kind, docLang));
+      if (docLang !== 'en') a.setAttribute('hreflang', docLang); else a.removeAttribute('hreflang');
+    });
+  }
+
   /* ---------- i18n ---------- */
   function detectLang() {
+    // страница документа: интерфейс на языке документа (EN или RU), для других языков — английский (основной)
+    if (DOC_LANG) return DOC_LANG === 'ru' ? 'ru' : 'en';
     var q = new URLSearchParams(location.search).get('lang');
     if (q === 'ru' || q === 'en') {
       try { localStorage.setItem('lang', q); } catch (e) {}
@@ -72,9 +112,7 @@
         if (v != null) el.setAttribute(attr, v);
       });
     });
-    document.querySelectorAll('[data-lang]').forEach(function (b) {
-      b.setAttribute('aria-pressed', b.getAttribute('data-lang') === LANG ? 'true' : 'false');
-    });
+    syncLangLinks();
     // длинные тексты (условия, конфиденциальность) лежат в HTML блоками по языку
     document.querySelectorAll('[data-lang-block]').forEach(function (b) {
       b.hidden = b.getAttribute('data-lang-block') !== LANG;
@@ -96,6 +134,7 @@
 
   function loadLang(lang) {
     LANG = lang;
+    syncLangLinks();
     var url = new URL('i18n/' + lang + '.json', ROOT);
     var dict = fetch(url.href, { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
@@ -120,7 +159,26 @@
     if (el) el.scrollIntoView({ block: 'start', behavior: 'auto' });
   }
 
+  // на документе не на EN/RU (иврит, испанский…) — в переключателе третья, нажатая кнопка с языком документа
+  function addDocLangButton() {
+    if (!DOC_LANG || DOC_LANG === 'en' || DOC_LANG === 'ru') return;
+    var group = document.querySelector('.head-tools .lang');
+    if (!group || group.querySelector('[data-lang="' + DOC_LANG + '"]')) return;
+    var sep = document.createElement('span');
+    sep.setAttribute('aria-hidden', 'true');
+    sep.textContent = '|';
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('data-lang', DOC_LANG);
+    b.setAttribute('lang', DOC_LANG);
+    b.setAttribute('aria-pressed', 'true');
+    b.textContent = DOC_LANG.split('-')[0].toUpperCase();
+    group.appendChild(sep);
+    group.appendChild(b);
+  }
+
   function initLang() {
+    addDocLangButton();
     loadLang(detectLang());
     // в любом случае показать текст не позже чем через 300 мс
     setTimeout(function () { html.classList.remove('i18n-loading'); }, 300);
@@ -128,6 +186,13 @@
     document.querySelectorAll('[data-lang]').forEach(function (b) {
       b.addEventListener('click', function () {
         var lang = b.getAttribute('data-lang');
+        if (DOC) {
+          // страница документа: открыть этот же документ на выбранном языке (якорь сохраняется)
+          if (lang === DOC_LANG) return;
+          if (lang === 'ru' || lang === 'en') { try { localStorage.setItem('lang', lang); } catch (e) {} }
+          location.href = docUrl(DOC, lang) + location.hash;
+          return;
+        }
         if (lang !== 'ru' && lang !== 'en') return;
         try { localStorage.setItem('lang', lang); } catch (e) {}
         // убрать ?lang из адреса, чтобы выбор не перебивался при перезагрузке
